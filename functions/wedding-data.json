@@ -89,7 +89,11 @@
   "mhyj0919",
   "myyj0919",
   "myyj0919_p",
-  "dhjh0913"
+  "dhjh0913",
+  "sgye0920",
+  "ksyj0920",
+  "tkhj0920",
+  "shds1128"
   ],
   "template01": {
     "open": true,
@@ -671,115 +675,6 @@
     "rsvp": {
   "enabled": true,
   "sheetId": "1887qHyS06drL1h1Y43dHBLQXQeAdek8BYx8DlhrSoi4"
-}
-  },
-   "sgye0920": {
-    "open": true,
-    "keepForever": false,
-    "bgm": "09",
-    "bgmAutoPlay": true,
-    "settings": {
-    "disableZoom": true
-  },
-    "intro": {
-      "title": "남예은 & 임성곤 결혼식에 초대합니다",
-      "groomName": "임성곤",
-      "brideName": "남예은",
-      "date": "2026년 9월 20일 일요일 오후 5시 30분",
-      "location": "엘리에나호텔",
-      "message": "소중한 날, 따뜻한 마음으로 함께해 주세요.",
-      "mainImage": "/images/sgye0920/main.jpg?v=1",
-      "thumbnail": "/images/sgye0920/thumbnail.jpg",
-      "kakaoThumbnail": "/images/sgye0920/thumbnail_kakao.jpg?v=1"
-    },
-  "parents": {
-  "groom": {
-    "father": {
-      "name": "임현덕",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "공해정",
-      "symbol": "none"
-    },
-    "relation": "장남"
-  },
-  "bride": {
-    "father": {
-      "name": "남찬우",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "이현순",
-      "symbol": "none"
-    },
-    "relation": "장녀"
-  }
-},
-    "contacts": {
-      "enabled": true,
-      "groom": [
-        { "name": "임성곤", "relation": "신랑", "phone": "010-6664-1804" },
-        { "name": "임현덕", "relation": "아버님", "phone": "010-5218-1804" },
-        { "name": "공해정", "relation": "어머님", "phone": "010-3224-1804" }
-],
-      "bride": [
-        { "name": "남예은", "relation": "신부", "phone": "010-9959-4388" },
-        { "name": "남찬우", "relation": "아버님", "phone": "010-5221-6029" },
-        { "name": "이현순", "relation": "어머님", "phone": "010-2229-5608" }
-]
-    },
-    "calendar": {
-      "date": "2026-09-20T17:30:00+09:00"
-    },
-    "gallery": [
-      "/images/sgye0920/gallery1.jpg",
-      "/images/sgye0920/gallery2.jpg",
-      "/images/sgye0920/gallery3.jpg",
-      "/images/sgye0920/gallery4.jpg",
-      "/images/sgye0920/gallery5.jpg",
-      "/images/sgye0920/gallery6.jpg"
-    ],
-    "video": {
-"enabled": false,
-"type": "",
-"url": "",
-"position": ""
-},
-    "map": {
-  "name": "엘리에나호텔",
-  "address": "5층 그랜드볼룸\n서울 강남구 논현로 645",
-  "lat": 37.5111761535579,
-  "lng": 127.0315340865693,
-  "transport": {
-    "shuttle": "",
-    "subway": "학동역 4번출구 및 언주역 2번출구 사이\n셔틀버스는 별도로 운행하지 않습니다.",
-    "bus": "",
-    "publicTransport": "",
-    "car": "",
-    "parking": ""
-  }
-},
-"information": [
-  {
-    "title": "화환 안내",
-    "content": "화환은 정중히 사양하고자 하오니\n축하해 주시는 마음만 감사히 받겠습니다."
-  }
-],
-    "accounts": {
-      "groom": [
-        { "name": "임성곤", "bank": "농협은행", "number": "0106664180409" },
-        { "name": "임현덕", "bank": "농협은행", "number": "10001452086642" },
-        { "name": "공해정", "bank": "농협은행", "number": "10001452074623" }
-      ],
-      "bride": [
-        { "name": "남예은", "bank": "카카오뱅크", "number": "3333372561790" },
-        { "name": "남찬우", "bank": "하나은행", "number": "14989100073607" },
-        { "name": "이현순", "bank": "국민은행", "number": "16580104331963" }
-      ]
-    },
-    "rsvp": {
-  "enabled": false
 }
   },
    "dwhj1011": {
@@ -2102,143 +1997,6 @@
     "rsvp": {
   "enabled": true,
   "sheetId": "1S_dsIvUhNYlBwCw0QzlNd-zuAgujIW3D2G4rYfobKSk"
-}
-  },
-  "ksyj0920": {
-    "open": true,
-    "keepForever": false,
-    "bgm": "10",
-    "settings": {
-    "disableZoom": true
-  },
-    "intro": {
-      "title": "민경식 & 모예진 결혼식에 초대합니다",
-      "groomName": "민경식",
-      "brideName": "모예진",
-      "date": "2026년 09월 20일 일요일 오전 11시",
-      "location": "웨스턴베니비스 영등포",
-      "message": "함께 보낸 모든 계절이\n저희에게는 소중한 기억이었습니다.\n이제 또 하나의 계절을 함께 맞이하기 위해,\n하나의 길을 걷기로 했습니다.\n그 시작의 자리에서\n두 사람을 따뜻하게 바라봐 주세요.",
-      "mainImage": "/images/ksyj0920/main.jpg",
-      "thumbnail": "/images/ksyj0920/thumbnail.jpg",
-      "kakaoThumbnail": "/images/ksyj0920/thumbnail_kakao.jpg"
-    },
-  "parents": {
-  "groom": {
-    "father": {
-      "name": "민영준",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "이정숙",
-      "symbol": "none"
-    },
-    "relation": "차남"
-  },
-  "bride": {
-    "father": {
-      "name": "모인수",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "박미현",
-      "symbol": "none"
-    },
-    "relation": "장녀"
-  }
-},
-    "contacts": {
-      "enabled": true,
-      "groom": [
-        { "name": "민경식", "relation": "신랑", "phone": "010-9228-8919" },
-        { "name": "민영준", "relation": "아버님", "phone": "010-5384-8911" },
-        { "name": "이정숙", "relation": "어머님", "phone": "010-6349-8912" }
-      ],
-      "bride": [
-        { "name": "모예진", "relation": "신부", "phone": "010-4128-9563" },
-        { "name": "모인수", "relation": "아버님", "phone": "010-5471-9563" },
-        { "name": "박미현", "relation": "어머님", "phone": "010-4772-9563" }
-      ]
-    },
-    "calendar": {
-      "date": "2026-09-20T11:00:00+09:00"
-    },
-    "gallery": [
-      "/images/ksyj0920/gallery1.jpg",
-      "/images/ksyj0920/gallery2.jpg",
-      "/images/ksyj0920/gallery3.jpg",
-      "/images/ksyj0920/gallery4.jpg",
-      "/images/ksyj0920/gallery5.jpg",
-      "/images/ksyj0920/gallery6.jpg",
-      "/images/ksyj0920/gallery7.jpg",
-      "/images/ksyj0920/gallery8.jpg",
-      "/images/ksyj0920/gallery9.jpg",
-      "/images/ksyj0920/gallery10.jpg",
-      "/images/ksyj0920/gallery11.jpg",
-      "/images/ksyj0920/gallery12.jpg",
-      "/images/ksyj0920/gallery13.jpg",
-      "/images/ksyj0920/gallery14.jpg",
-      "/images/ksyj0920/gallery15.jpg",
-      "/images/ksyj0920/gallery16.jpg",
-      "/images/ksyj0920/gallery17.jpg",
-      "/images/ksyj0920/gallery18.jpg",
-      "/images/ksyj0920/gallery19.jpg",
-      "/images/ksyj0920/gallery20.jpg",
-      "/images/ksyj0920/gallery21.jpg",
-      "/images/ksyj0920/gallery22.jpg",
-      "/images/ksyj0920/gallery23.jpg",
-      "/images/ksyj0920/gallery24.jpg",
-      "/images/ksyj0920/gallery25.jpg",
-      "/images/ksyj0920/gallery26.jpg",
-      "/images/ksyj0920/gallery27.jpg",
-      "/images/ksyj0920/gallery28.jpg",
-      "/images/ksyj0920/gallery29.jpg",
-      "/images/ksyj0920/gallery30.jpg"
-    ],
-   "video": {
-  "enabled": false,
-  "type": "",
-  "url": "",
-  "position": ""
-},
-    "map": {
-  "name": "웨스턴베니비스 영등포",
-  "address": "2층 그랜드볼룸홀\n서울 영등포구 국회대로 558",
-  "lat": 37.527747377026635,
-  "lng": 126.89612380542675,
-  "transport": {
-    "subway": "2, 5호선 영등포구청역 3번 출구에서 200M (도보 2분)",
-    "bus": "6637, 5, 02, 12, 5620, 6631, 70-3",
-    "publicTransport": "",
-    "ktx": "",
-    "train": "",
-    "shuttle": "",
-    "expressbus": "",
-    "taxi": "",
-    "car": "",
-    "parking": "현대해상 강서지점 건물 내 지하주차장 이용\n(2시간 무료)\n네비게이션 주소 검색\n서울시 영등포구 당산로 141 현대해상 강서사옥"
-  }
-},
-"information": [
-  {
-    "title": "화환 안내",
-    "content": "예식장 내부 공간이 협소하여\n마음만 감사히 받고\n화환은 정중히 사양하고자 합니다.\n\n보내주시는 따뜻한 정성 잊지 않고\n깊이 간직하겠습니다."
-  }
-],
-    "accounts": {
-      "groom": [
-        { "name": "민경식", "bank": "국민은행", "number": "411801-04-430659" },
-        { "name": "민영준", "bank": "신한은행", "number": "110-021-582026" },
-        { "name": "이정숙", "bank": "신한은행", "number": "110-022-421296" }
-],
-      "bride": [
-        { "name": "모예진", "bank": "국민은행", "number": "411801-04-430493" },
-        { "name": "모인수", "bank": "국민은행", "number": "212210613586" },
-        { "name": "박미현", "bank": "신한은행", "number": "110-221-286172" }
-]
-    },
-    "rsvp": {
-  "enabled": true,
-  "sheetId": "1ysuoaBkHcX7xrKRpx51Ra0ADaU_cnwYVb03rHeVoi9w"
 }
   },
   "jhhm1010": {
@@ -5787,128 +5545,6 @@
   "enabled": false
 }
   },
-  "shds1128": {
-    "open": true,
-    "keepForever": false,
-    "bgm": "07",
-    "bgmAutoPlay": true,
-    "settings": {
-    "disableZoom": true
-  },
-    "intro": {
-      "title": "상혁 & 다솜 결혼식에 초대합니다",
-      "groomName": "박상혁",
-      "brideName": "봉다솜",
-      "date": "2026년 11월 28일 토요일 오전 11시",
-      "location": "웨스턴베니비스 영등포",
-      "message": "서로를 만나 웃음이 많아졌고,\n함께하는 시간이 쌓일수록\n평생을 함께하고 싶다는 마음이 깊어졌습니다.\n\n감사한 분들을 모시고\n저희 두 사람의 새로운 출발을\n함께 나누고자 합니다.\n\n귀한 걸음 하시어\n따뜻한 축복과 응원을 보내주시면\n더없이 큰 기쁨이 되겠습니다.",
-      "mainImage": "/images/shds1128/main.jpg",
-      "thumbnail": "/images/shds1128/thumbnail.jpg",
-      "kakaoThumbnail": "/images/shds1128/thumbnail_kakao.jpg"
-    },
-  "parents": {
-  "groom": {
-    "father": {
-      "name": "박현수",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "표인숙",
-      "symbol": "none"
-    },
-    "relation": "아들"
-  },
-  "bride": {
-    "father": {
-      "name": "봉종현",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "나희정",
-      "symbol": "none"
-    },
-    "relation": "딸"
-  }
-},
-    "contacts": {
-      "enabled": false,
-      "groom": [],
-      "bride": []
-    },
-    "calendar": {
-      "date": "2026-11-28T11:00:00+09:00"
-    },
-    "gallery": [
-      "/images/shds1128/gallery1.jpg?v=1",
-      "/images/shds1128/gallery2.jpg?v=1",
-      "/images/shds1128/gallery3.jpg?v=1",
-      "/images/shds1128/gallery4.jpg?v=1",
-      "/images/shds1128/gallery5.jpg?v=1",
-      "/images/shds1128/gallery6.jpg?v=1",
-      "/images/shds1128/gallery7.jpg?v=1",
-      "/images/shds1128/gallery8.jpg?v=1",
-      "/images/shds1128/gallery9.jpg?v=1",
-      "/images/shds1128/gallery10.jpg?v=1",
-      "/images/shds1128/gallery11.jpg?v=1",
-      "/images/shds1128/gallery12.jpg?v=1",
-      "/images/shds1128/gallery13.jpg?v=1",
-      "/images/shds1128/gallery14.jpg?v=1",
-      "/images/shds1128/gallery15.jpg?v=1",
-      "/images/shds1128/gallery16.jpg?v=1",
-      "/images/shds1128/gallery17.jpg?v=1",
-      "/images/shds1128/gallery18.jpg?v=1",
-      "/images/shds1128/gallery19.jpg?v=1",
-      "/images/shds1128/gallery20.jpg?v=1",
-      "/images/shds1128/gallery21.jpg?v=1"
-    ],
-   "video": {
-  "enabled": false,
-  "type": "",
-  "url": "",
-  "position": ""
-},
-    "map": {
-  "name": "웨스턴베니비스 영등포",
-  "address": "2층 그랜드볼룸홀\n서울특별시 영등포구 국회대로 558",
-  "lat": 37.527747377026635,
-  "lng": 126.89612380542675,
-  "transport": {
-  "custom": [
-    {
-      "title": "지하철 이용 시",
-      "description": "2, 5호선 영등포구청역 3번 출구에서 200M (도보 2분)"
-    },
-    {
-      "title": "버스 이용 시",
-      "description": "6637, 5, 02, 12, 5620, 6631, 70-3"
-    },
-    {
-      "title": "주차 안내",
-      "description": "웨딩 고객 전용 주차장\n현대해상 강서지점 건물 내 지하주차장 이용\n(2시간 무료)"
-    },
-    {
-      "title": "네비게이션 주소 검색",
-      "description": "서울시 영등포구 당산로 141 현대해상 강서사옥"
-    }
-  ]
-}
-},
-"information": [],
-    "accounts": {
-      "groom": [
-        { "name": "박상혁", "bank": "국민", "number": "52490101172722" },
-        { "name": "박현수", "bank": "국민", "number": "22880104109355" }
-],
-      "bride": [
-        { "name": "봉다솜", "bank": "국민", "number": "29320204302690" },
-        { "name": "봉종현", "bank": "국민", "number": "251010020662" },
-        { "name": "나희정", "bank": "국민", "number": "832240042803" }
-]
-    },
-    "rsvp": {
-  "enabled": false
-}
-  },
   "jsyr1017": {
     "open": true,
     "keepForever": false,
@@ -8354,7 +7990,7 @@
   "custom": [
     {
       "title": "<셔틀 배차 정보>",
-      "description": "양재역 1번출구 수협은행 앞 11:00 출발\n~ 대전라도무스 16:00 출발\n삼성전자 H3사업장 11:30 출발\n~ 대전라도무스 16:00 출발\n삼성전자 DSR A타워 11:30 출발\n~ 대전라도무스 16:00 출발"
+      "description": "양재역 1번출구 수협은행 앞 11:00 출발\n~ 대전라도무스 16:00 출발\n삼성전자 H3사업장 11:00 출발\n~ 대전라도무스 15:00 출발\n삼성전자 DSR A타워 11:30 출발\n~ 대전라도무스 16:00 출발"
     },
     {
       "title": "<지하철+버스>",
@@ -8375,10 +8011,14 @@
 ],
     "accounts": {
       "groom": [
-        { "name": "권용준", "bank": "KB국민은행", "number": "94290200048281" }
+        { "name": "권용준", "bank": "KB국민은행", "number": "942902-00-048281" },
+        { "name": "권경일", "bank": "하나은행", "number": "562-910446-67507" },
+        { "name": "김은주", "bank": "하나은행", "number": "689-910014-65607" }
 ],
       "bride": [
-        { "name": "김예린", "bank": "새마을금고", "number": "9003294767297" }
+        { "name": "김예린", "bank": "새마을금고", "number": "9003-2947-6729-7" },
+        { "name": "김도황", "bank": "하나은행", "number": "332-18-08687-5" },
+        { "name": "김은영", "bank": "농협", "number": "351-2656-9057-43" }
 ]
     },
     "rsvp": {
@@ -9942,138 +9582,6 @@
   "enabled": false
 }
   },
-  "tkhj0920": {
-    "open": true,
-    "keepForever": false,
-    "bgm": "03",
-    "bgmAutoPlay": true,
-    "settings": {
-    "disableZoom": true
-  },
-    "intro": {
-      "title": "여태경 & 김혜주 결혼식에 초대합니다",
-      "groomName": "여태경",
-      "brideName": "김혜주",
-      "date": "2026년 9월 20일 일요일 오후 2시30분",
-      "location": "빌라드 지디 안산점",
-      "message": "인생은 누구나 비슷한 길을 걸어간다.\n결국엔 늙어서 지난 날을 추억하는 것일 뿐이다.\n그러니 결혼은 따뜻한 사람과 하거라\n- 영화 '어바웃 타임' -\n\n부부라는 이름의 첫 시작,\n그 설렘의 순간에 소중한 분들을 초대합니다.",
-      "mainImage": "/images/tkhj0920/main.jpg?v=1",
-      "thumbnail": "/images/tkhj0920/thumbnail.jpg",
-      "kakaoThumbnail": "/images/tkhj0920/thumbnail_kakao.jpg"
-    },
-  "parents": {
-  "groom": {
-    "father": {
-      "name": "여돈현",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "채성자",
-      "symbol": "none"
-    },
-    "relation": "장남"
-  },
-  "bride": {
-    "father": {
-      "name": "김도중",
-      "symbol": "none"
-    },
-    "mother": {
-      "name": "허효숙",
-      "symbol": "none"
-    },
-    "relation": "차녀"
-  }
-},
-    "contacts": {
-      "enabled": true,
-      "groom": [
-        { "name": "여태경", "relation": "신랑", "phone": "010-9936-0185" },
-        { "name": "여돈현", "relation": "아버님", "phone": "010-3605-8164" },
-        { "name": "채성자", "relation": "어머님", "phone": "010-8739-8164" }
-      ],
-      "bride": [
-        { "name": "김혜주", "relation": "신부", "phone": "010-3396-7003" },
-        { "name": "김도중", "relation": "아버님", "phone": "010-2270-3839" },
-        { "name": "허효숙", "relation": "어머님", "phone": "010-2929-3830" }
-      ]
-    },
-    "calendar": {
-      "date": "2026-09-20T14:30:00+09:00"
-    },
-    "gallery": [
-      "/images/tkhj0920/gallery1.jpg?v=3",
-      "/images/tkhj0920/gallery2.jpg?v=3",
-      "/images/tkhj0920/gallery3.jpg?v=3",
-      "/images/tkhj0920/gallery4.jpg?v=3",
-      "/images/tkhj0920/gallery5.jpg?v=3",
-      "/images/tkhj0920/gallery6.jpg?v=3",
-      "/images/tkhj0920/gallery7.jpg?v=3",
-      "/images/tkhj0920/gallery8.jpg?v=3",
-      "/images/tkhj0920/gallery9.jpg?v=3",
-      "/images/tkhj0920/gallery10.jpg?v=3",
-      "/images/tkhj0920/gallery11.jpg?v=3",
-      "/images/tkhj0920/gallery12.jpg?v=3",
-      "/images/tkhj0920/gallery13.jpg?v=3",
-      "/images/tkhj0920/gallery14.jpg?v=3",
-      "/images/tkhj0920/gallery15.jpg?v=3",
-      "/images/tkhj0920/gallery16.jpg?v=3",
-      "/images/tkhj0920/gallery17.jpg?v=3",
-      "/images/tkhj0920/gallery18.jpg?v=3"
-    ],
-   "video": {
-  "enabled": false,
-  "type": "",
-  "url": "",
-  "position": ""
-},
-    "map": {
-  "name": "빌라드 지디 안산점",
-  "address": "그레이스 켈리홀\n경기 안산시 단원구 광덕4로 140",
-  "lat": 37.314730311536394,
-  "lng": 126.82791065723133,
-  "transport": {
-  "custom": [
-    {
-      "title": "지하철",
-      "description": "지하철 4호선 고잔역(고대안산병원) 2번 출구에서\n왼쪽 대로변 따라 200m 전방에 위치"
-    },
-    {
-      "title": "자가용",
-      "description": "경기 안산시 단원구 광덕4로 140 지디팰리스 타워\n(고잔동703)"
-    },
-    {
-      "title": "주차",
-      "description": "빌라드 지디 주차장 이용"
-    }
-]
-}
-},
-"information": [
-    {
-    "title": "포토부스 & 방명록",
-    "content": "포토부스 앞, 방명록 액자가 준비되어 있습니다.\n두 사람의 새로운 시작을\n축하하는 마음을 한마디 남겨주세요.♥"
-  },
-  {
-    "title": "화환 안내",
-    "content": "예식 장소가 협소하여\n화환은 정중히 사양하오니\n넓은 양해 부탁드립니다.\n보내주시는 그 마음을 소중히 간직하며\n예쁘게 잘 살겠습니다."
-  }
-],
-    "accounts": {
-      "groom": [
-        { "name": "여태경", "bank": "카카오뱅크", "number": "3333-07-3968103" }
-],
-      "bride": [
-        { "name": "김혜주", "bank": "하나은행", "number": "467-910701-85107" },
-        { "name": "김도중", "bank": "신협", "number": "0319613278246" },
-        { "name": "허호숙", "bank": "우리", "number": "1002153-227684" }
-]
-    },
-    "rsvp": {
-  "enabled": true,
-  "sheetId": "1-Pv_6vtoADRBnb4g9HkJeFkgVuXKkCcXOHBz754YPzA"
-}
-  },
   "mhgr1122": {
     "open": true,
     "keepForever": false,
@@ -10192,7 +9700,7 @@
     "accounts": {
       "groom": [
         { "name": "장명호", "bank": "기업", "number": "97200646101019" },
-        { "name": "장옥주", "bank": "기업", "number": "32101103019" },
+        { "name": "장옥주", "bank": "기업", "number": "46101789001018" },
         { "name": "권선희", "bank": "농협", "number": "19302403466" }
 ],
       "bride": [
@@ -14974,10 +14482,6 @@
     "content": "웨딩홀 내부 주차장은\n교통약자 전용으로 운영됩니다.\n일반 하객분들께서는\n\"빌라드지디 안양 제2주차장\"을\n이용해 주시기 바랍니다."
   },
   {
-    "title": "화환 안내",
-    "content": "축하 화환은 마음만 감사히 받고\n정중히 사양합니다.\n오셔서 축복해 주시는 마음만\n감사히 받겠습니다."
-  },
-  {
     "title": "식사 안내",
     "content": "식사는 예식 30분 전부터\n연회장에서 가능합니다."
   }
@@ -15482,7 +14986,7 @@
     },
     {
       "title": "셔틀버스",
-      "description": "- 5호선 여의나루역 1번 출구 수시 운행 (7분 소요)\n- 삼성전자 화성 캠퍼스, 천안 캠퍼스 배차 예정"
+      "description": "- 5호선 여의나루역 1번 출구 수시 운행 (7분 소요)\n- 화성사업장 H1 41 or 42번 승강장 13:30 출발\n- 온양사업장 A3 승강장 12:40 출발\n  천안사업장 1번 승강장 13:10 경유"
     },
     {
       "title": "주차",
@@ -16569,8 +16073,8 @@
 ],
       "bride": [
         { "name": "정지인", "bank": "토스뱅크", "number": "1001-3148-4311" },
-        { "name": "정노식", "bank": "토스뱅크", "number": "1001-8803-9543" },
-        { "name": "반미란", "bank": "토스뱅크", "number": "1002-4450-3836" }
+        { "name": "정노식", "bank": "토스뱅크", "number": "1002-4450-3836" },
+        { "name": "반미란", "bank": "토스뱅크", "number": "1001-8803-9543" }
       ]
     },
     "rsvp": {
@@ -20338,8 +19842,8 @@
 },
 "information": [
   {
-    "title": "ㅣ폴라로이드 방명록 안내",
-    "content": "소중한 순간을 남길 수 있도록\n폴라로이드 방명록을 준비했습니다.\n따뜻한 축하의 한마디와 함께\n추억을 남겨주세요!"
+    "title": "ㅣ필름 카메라 방명록",
+    "content": "저희와 여러분의 소중한 순간들을\n자유롭게 담아주세요 !\n📸 촬영할 때는 반드시 플래시를 켜주세요.\n(총 27장 촬영 가능합니다.)\n\n*촬영 후 카메라는\n꼭 저희에게 반납해 주셔야 합니다*\n\n여러분이 남겨주신 추억을\n소중히 간직하겠습니다♥"
   },
   {
     "title": "ㅣ식사 안내",
@@ -20711,7 +20215,6 @@
         { "name": "배상원", "bank": "하나은행", "number": "181-910333-16107" }
 ],
       "bride": [
-        { "name": "정용철", "bank": "카카오뱅크", "number": "3333-36-5207506" },
         { "name": "조경진", "bank": "우체국", "number": "110-0074-29066" },
         { "name": "정도윤", "bank": "신한은행", "number": "110-539-342263" }
 ]
@@ -22195,7 +21698,7 @@
         { "name": "현월숙", "bank": "신한은행", "number": "110-235-027900" }
 ],
       "bride": [
-        { "name": "박서연", "bank": "미래에셋증권", "number": "400792896810" },
+        { "name": "박서연", "bank": "카카오뱅크", "number": "3333-09-6357884" },
         { "name": "박달호", "bank": "농협", "number": "312-0109-0130-91" },
         { "name": "이경순", "bank": "농협", "number": "753-016511-01-837" }
 ]
@@ -23241,7 +22744,7 @@
 "information": [
   {
     "title": "<식사 안내>",
-    "content": "2층 연회장에서 뷔페로 준비되어 있습니다.\n식사는 예식 30분 전부터\n자유롭게 이용 가능하오니\n먼저 식사를 원하시는 분들은\n2층 연회장을 이용해주세요."
+    "content": "4층 연회장에서 뷔페로 준비되어 있습니다.\n식사는 예식 30분 전부터\n자유롭게 이용 가능하오니\n먼저 식사를 원하시는 분들은\n2층 연회장을 이용해주세요."
   },
   {
     "title": "<ATM 및 주차 정산 안내>",
@@ -25333,7 +24836,7 @@
       "name": "노현옥",
       "symbol": "none"
     },
-    "relation": "장남"
+    "relation": "아들"
   },
   "bride": {
     "father": {
@@ -25344,7 +24847,7 @@
       "name": "민숙이",
       "symbol": "none"
     },
-    "relation": "차녀"
+    "relation": "딸"
   }
 },
     "contacts": {
@@ -26378,7 +25881,7 @@
   "sjbm1108": {
     "open":true,
     "keepForever": false,
-    "bgm": "05",
+    "bgm": "/music/custom_sjbm1108.mp3",
     "bgmAutoPlay": true,
     "settings": {
     "disableZoom": true
@@ -26435,26 +25938,26 @@
       "date": "2026-11-08T11:30:00+09:00"
     },
     "gallery": [
-      "/images/sjbm1108/gallery8.jpg",
-      "/images/sjbm1108/gallery1.jpg",
-      "/images/sjbm1108/gallery7.jpg",
-      "/images/sjbm1108/gallery9.jpg",
-      "/images/sjbm1108/gallery10.jpg",
-      "/images/sjbm1108/gallery11.jpg",
-      "/images/sjbm1108/gallery2.jpg",
-      "/images/sjbm1108/gallery3.jpg",
-      "/images/sjbm1108/gallery4.jpg",
-      "/images/sjbm1108/gallery5.jpg",
-      "/images/sjbm1108/gallery6.jpg",
-      "/images/sjbm1108/gallery12.jpg",
-      "/images/sjbm1108/gallery13.jpg",
-      "/images/sjbm1108/gallery14.jpg",
-      "/images/sjbm1108/gallery15.jpg",
-      "/images/sjbm1108/gallery16.jpg",
-      "/images/sjbm1108/gallery17.jpg",
-      "/images/sjbm1108/gallery18.jpg",
-      "/images/sjbm1108/gallery19.jpg",
-      "/images/sjbm1108/gallery20.jpg"
+      "/images/sjbm1108/gallery1.jpg?v=1",
+      "/images/sjbm1108/gallery2.jpg?v=1",
+      "/images/sjbm1108/gallery3.jpg?v=1",
+      "/images/sjbm1108/gallery4.jpg?v=1",
+      "/images/sjbm1108/gallery5.jpg?v=1",
+      "/images/sjbm1108/gallery6.jpg?v=1",
+      "/images/sjbm1108/gallery7.jpg?v=1",
+      "/images/sjbm1108/gallery8.jpg?v=1",
+      "/images/sjbm1108/gallery9.jpg?v=1",
+      "/images/sjbm1108/gallery10.jpg?v=1",
+      "/images/sjbm1108/gallery11.jpg?v=1",
+      "/images/sjbm1108/gallery12.jpg?v=1",
+      "/images/sjbm1108/gallery13.jpg?v=1",
+      "/images/sjbm1108/gallery14.jpg?v=1",
+      "/images/sjbm1108/gallery15.jpg?v=1",
+      "/images/sjbm1108/gallery16.jpg?v=1",
+      "/images/sjbm1108/gallery17.jpg?v=1",
+      "/images/sjbm1108/gallery18.jpg?v=1",
+      "/images/sjbm1108/gallery19.jpg?v=1",
+      "/images/sjbm1108/gallery20.jpg?v=1"
     ],
     "video": {
   "enabled": false,
@@ -26491,7 +25994,7 @@
 "information": [
   {
     "title": "식사 안내",
-    "content": "5층 연회장에서 뷔페로 준비되어 있습니다.\n식권은 6층 축의대에서 수령해 주세요."
+    "content": "5층 연회장에서 뷔페로 준비되어 있습니다.\n식권은 6층 축의대에서 수령해 주세요.\n* 뷔페 이용시간 11:00~13:00"
   },
   {
     "title": "ATM",
@@ -27143,10 +26646,10 @@
       "/images/jhjy1121/gallery18.jpg"
     ],
     "video": {
-  "enabled": false,
-  "type": "",
-  "url": "",
-  "position": ""
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/Um9nU6Zbt7g",
+  "position": "afterCalendar"
 },
     "map": {
   "name": "호텔수성 수성스퀘어",
@@ -30792,10 +30295,10 @@
       "title": "김권영 & 김명성 결혼식에 초대합니다",
       "groomName": "김권영",
       "brideName": "김명성",
-      "date": "2026년 12월 12일 토요일 오후 5시",
-      "location": "씨엘드레브",
+      "date": "2026년 12월 13일 일요일 오전 11시",
+      "location": "씨엘드포레",
       "message": "서로의 이름을 부르는 것만으로도\n사랑의 깊이를 확인할 수 있는 두 사람이\n꽃과 나무처럼 걸어와서\n서로의 모든 것이 되기 위해\n오랜 기다림 끝에 혼례식을 치르는 날\n세상은 더욱 아름다워라\n\n-이해인 '사랑의 사람들이여'-\n\n고요히 깊어지는 겨울날,\n저희는 서로에게\n가장 따뜻한 이름이 되기로 했습니다.\n\n저희의 시작에 따뜻한 마음을 더해 주시면\n오래도록 감사히 간직하겠습니다.",
-      "mainImage": "/images/kyms1212/main.jpg",
+      "mainImage": "/images/kyms1212/main.jpg?v=1",
       "thumbnail": "/images/kyms1212/thumbnail.jpg",
       "kakaoThumbnail": "/images/kyms1212/thumbnail_kakao.jpg"
     },
@@ -30829,7 +30332,7 @@
       "bride": []
     },
     "calendar": {
-      "date": "2026-12-12T17:00:00+09:00"
+      "date": "2026-12-13T11:00:00+09:00"
     },
     "gallery": [
       "/images/kyms1212/gallery1.jpg?v=2",
@@ -30870,19 +30373,23 @@
   "position": ""
 },
     "map": {
-  "name": "씨엘드레브",
-  "address": "단독홀\n대전광역시 서구 계룡로314번길 8",
-  "lat": 36.3533468924046,
-  "lng": 127.362968177073,
+  "name": "씨엘드포레",
+  "address": "단독홀\n대전 동구 동서대로 1700 호텔선샤인 7층",
+  "lat": 36.349281699594435,
+  "lng": 127.438479789344,
   "transport": {
   "custom": [
     {
-      "title": "주차",
-      "description": "건물 내 지상/지하 주차장\n대전일보사 지하주차장\n월평1동 번지 공영 주차장"
+      "title": "고속·시외버스",
+      "description": "대전복합터미널 맞은편 위치 (도보 1분)"
     },
     {
-      "title": "버스",
-      "description": "대전일보사 하차\n운행버스 3, 101, 103, 105, 107, 116, 119, 213, 312"
+      "title": "자차",
+      "description": "대전IC에서 약 5분 거리"
+    },
+    {
+      "title": "주차",
+      "description": "투썸플레이스를 지나 호텔 선샤인 주차타워 입구 이용\n2시간 무료주차 (주차권 없음)"
     }
   ]
 }
@@ -31202,16 +30709,18 @@
       "date": "2026-12-05T12:20:00+09:00"
     },
     "gallery": [
-      "/images/bjyk1205/gallery1.jpg?v=1",
-      "/images/bjyk1205/gallery2.jpg?v=1",
-      "/images/bjyk1205/gallery3.jpg?v=1",
-      "/images/bjyk1205/gallery5.jpg?v=1",
-      "/images/bjyk1205/gallery6.jpg?v=1",
-      "/images/bjyk1205/gallery7.jpg?v=1",
-      "/images/bjyk1205/gallery8.jpg?v=1",
-      "/images/bjyk1205/gallery9.jpg?v=1",
-      "/images/bjyk1205/gallery10.jpg?v=1",
-      "/images/bjyk1205/gallery11.jpg?v=1"
+      "/images/bjyk1205/gallery1.jpg?v=2",
+      "/images/bjyk1205/gallery2.jpg?v=2",
+      "/images/bjyk1205/gallery3-1.jpg?v=2",
+      "/images/bjyk1205/gallery3.jpg?v=2",
+      "/images/bjyk1205/gallery4.jpg?v=2",
+      "/images/bjyk1205/gallery5.jpg?v=2",
+      "/images/bjyk1205/gallery6.jpg?v=2",
+      "/images/bjyk1205/gallery7.jpg?v=2",
+      "/images/bjyk1205/gallery8.jpg?v=2",
+      "/images/bjyk1205/gallery9.jpg?v=2",
+      "/images/bjyk1205/gallery10.jpg?v=2",
+      "/images/bjyk1205/gallery11.jpg?v=2"
     ],
     "video": {
   "enabled": false,
@@ -31737,10 +31246,15 @@
       "date": "2026-12-19T13:10:00+09:00"
     },
     "gallery": [
-      "/images/shje1219/gallery1.jpg",
-      "/images/shje1219/gallery2.jpg",
-      "/images/shje1219/gallery3.jpg",
-      "/images/shje1219/gallery6.jpg"
+      "/images/shje1219/gallery2.jpg?v=1",
+      "/images/shje1219/gallery1.jpg?v=1",
+      "/images/shje1219/gallery3.jpg?v=1",
+      "/images/shje1219/gallery4.jpg?v=1",
+      "/images/shje1219/gallery5.jpg?v=1",
+      "/images/shje1219/gallery6.jpg?v=1",
+      "/images/shje1219/gallery7.jpg?v=1",
+      "/images/shje1219/gallery8.jpg?v=1",
+      "/images/shje1219/gallery9.jpg?v=2"
     ],
     "video": {
   "enabled": false,
@@ -32489,8 +32003,8 @@
 },
 "information": [
   {
-    "title": "식사안내",
-    "content": "13층 연회장에서\n예식 30분 전부터 식사 가능합니다."
+    "title": "연회장",
+    "content": "식사는 식 30분 전부터 이용 가능해요.\n만 5세 미만은 식권이 필요없으며\n만 5세 이상 만 12세 이하는\n어린이 식권을 받아주세요.\n180가지의 다양한 메뉴가 준비되어있으며\n음료와 주류는 무제한 이용이 가능합니다.\n즐거운 식사 시간 되세요!🍽"
   }
 ],
     "accounts": {
@@ -32723,11 +32237,12 @@
 "information": [],
     "accounts": {
       "groom": [
-        { "name": "정학준", "bank": "카카오뱅크", "number": "3333352297432" }
+        { "name": "정학준", "bank": "카카오뱅크", "number": "3333352297432" },
+        { "name": "정재용", "bank": "농협", "number": "89812271738" }
 ],
       "bride": [
         { "name": "박주언", "bank": "카카오뱅크", "number": "3333108047862" },
-        { "name": "양연희", "bank": "신한은행", "number": "110008981069" },
+        { "name": "양현희", "bank": "신한은행", "number": "110008981069" },
         { "name": "박재홍", "bank": "기업은행", "number": "60902516201011" }
       ]
     },
@@ -33031,6 +32546,7 @@
       "/images/jeye1213/gallery3.jpg",
       "/images/jeye1213/gallery4.jpg",
       "/images/jeye1213/gallery5.jpg",
+      "/images/jeye1213/gallery18.jpg",
       "/images/jeye1213/gallery6.jpg",
       "/images/jeye1213/gallery7.jpg",
       "/images/jeye1213/gallery8.jpg",
@@ -33043,7 +32559,6 @@
       "/images/jeye1213/gallery15.jpg",
       "/images/jeye1213/gallery16.jpg",
       "/images/jeye1213/gallery17.jpg",
-      "/images/jeye1213/gallery18.jpg",
       "/images/jeye1213/gallery19.jpg",
       "/images/jeye1213/gallery20.jpg"
     ],
@@ -34083,9 +33598,9 @@
       "date": "2027년 1월 24일 일요일 오후 12시 30분",
       "location": "솔스퀘어컨벤션",
       "message": "“사람을 사랑한다는 것은,\n그 사람의 세상을 함께 사랑하는 일이다.”\n- 김용택 <사람을 사랑한다는 것은> -\n\n서로의 하루를 사랑하고,\n서로의 계절을 함께하며\n평생 같은 곳을 바라보며 살아가겠습니다.\n귀한 걸음으로\n저희의 시작을 축복해 주세요.",
-      "mainImage": "/images/jbskw0124/main.jpg",
-      "thumbnail": "/images/jbskw0124/thumbnail.jpg",
-      "kakaoThumbnail": "/images/jbskw0124/thumbnail_kakao.jpg"
+      "mainImage": "/images/jbskw0124/main.jpg?v=1",
+      "thumbnail": "/images/jbskw0124/thumbnail.jpg?v=1",
+      "kakaoThumbnail": "/images/jbskw0124/thumbnail_kakao.jpg?v=1"
     },
   "parents": {
   "groom": {
@@ -34128,26 +33643,26 @@
       "date": "2027-01-24T12:30:00+09:00"
     },
     "gallery": [
-      "/images/jbskw0124/gallery1.jpg",
-      "/images/jbskw0124/gallery2.jpg",
-      "/images/jbskw0124/gallery3.jpg",
-      "/images/jbskw0124/gallery4.jpg",
-      "/images/jbskw0124/gallery5.jpg",
-      "/images/jbskw0124/gallery6.jpg",
-      "/images/jbskw0124/gallery7.jpg",
-      "/images/jbskw0124/gallery8.jpg",
-      "/images/jbskw0124/gallery9.jpg",
-      "/images/jbskw0124/gallery10.jpg",
-      "/images/jbskw0124/gallery11.jpg",
-      "/images/jbskw0124/gallery12.jpg",
-      "/images/jbskw0124/gallery13.jpg",
-      "/images/jbskw0124/gallery14.jpg",
-      "/images/jbskw0124/gallery15.jpg",
-      "/images/jbskw0124/gallery16.jpg",
-      "/images/jbskw0124/gallery17.jpg",
-      "/images/jbskw0124/gallery18.jpg",
-      "/images/jbskw0124/gallery19.jpg",
-      "/images/jbskw0124/gallery20.jpg"
+      "/images/jbskw0124/gallery1.jpg?v=1",
+      "/images/jbskw0124/gallery2.jpg?v=1",
+      "/images/jbskw0124/gallery3.jpg?v=1",
+      "/images/jbskw0124/gallery4.jpg?v=1",
+      "/images/jbskw0124/gallery5.jpg?v=1",
+      "/images/jbskw0124/gallery6.jpg?v=1",
+      "/images/jbskw0124/gallery7.jpg?v=1",
+      "/images/jbskw0124/gallery8.jpg?v=1",
+      "/images/jbskw0124/gallery9.jpg?v=1",
+      "/images/jbskw0124/gallery10.jpg?v=1",
+      "/images/jbskw0124/gallery11.jpg?v=1",
+      "/images/jbskw0124/gallery12.jpg?v=1",
+      "/images/jbskw0124/gallery13.jpg?v=1",
+      "/images/jbskw0124/gallery14.jpg?v=1",
+      "/images/jbskw0124/gallery15.jpg?v=1",
+      "/images/jbskw0124/gallery16.jpg?v=1",
+      "/images/jbskw0124/gallery17.jpg?v=1",
+      "/images/jbskw0124/gallery18.jpg?v=1",
+      "/images/jbskw0124/gallery19.jpg?v=1",
+      "/images/jbskw0124/gallery20.jpg?v=1"
     ],
     "video": {
   "enabled": false,
@@ -34391,15 +33906,22 @@
       "date": "2026-12-26T12:30:00+09:00"
     },
     "gallery": [
-      "/images/jsdy1226/gallery1.jpg",
-      "/images/jsdy1226/gallery2.jpg",
-      "/images/jsdy1226/gallery3.jpg",
-      "/images/jsdy1226/gallery4.jpg",
-      "/images/jsdy1226/gallery5.jpg",
-      "/images/jsdy1226/gallery6.jpg",
-      "/images/jsdy1226/gallery7.jpg",
-      "/images/jsdy1226/gallery9.jpg",
-      "/images/jsdy1226/gallery10.jpg"
+      "/images/jsdy1226/gallery1.jpg?v=1",
+      "/images/jsdy1226/gallery2.jpg?v=1",
+      "/images/jsdy1226/gallery3.jpg?v=1",
+      "/images/jsdy1226/gallery4.jpg?v=1",
+      "/images/jsdy1226/gallery5.jpg?v=1",
+      "/images/jsdy1226/gallery6.jpg?v=1",
+      "/images/jsdy1226/gallery7.jpg?v=1",
+      "/images/jsdy1226/gallery8.jpg?v=1",
+      "/images/jsdy1226/gallery9.jpg?v=1",
+      "/images/jsdy1226/gallery10.jpg?v=1",
+      "/images/jsdy1226/gallery11.jpg?v=1",
+      "/images/jsdy1226/gallery12.jpg?v=1",
+      "/images/jsdy1226/gallery13.jpg?v=1",
+      "/images/jsdy1226/gallery14.jpg?v=1",
+      "/images/jsdy1226/gallery15.jpg?v=1",
+      "/images/jsdy1226/gallery16.jpg?v=1"
     ],
     "video": {
   "enabled": false,
@@ -34437,6 +33959,10 @@
   {
     "title": "참석 여부",
     "content": "정성껏 모실 수 있도록,\n모바일 청첩장 하단의 RSVP를 통해\n참석 여부를 미리 알려주시길 부탁드립니다."
+  },
+  {
+    "title": "하객버스 안내",
+    "content": "[익산]고현교회 오전 9시 출발\n[전주]전북대학교병원 오전 8시 출발"
   },
     {
     "title": "식사 안내",
@@ -35049,7 +34575,7 @@
     "accounts": {
       "groom": [
         { "name": "김정배", "bank": "농협", "number": "418-02-105025" },
-        { "name": "조금숙", "bank": "농협", "number": "356-4266-78745" },
+        { "name": "조금숙", "bank": "농협", "number": "356-4266-787453" },
         { "name": "김세원", "bank": "우체국", "number": "110-0168-96897" }
       ],
       "bride": [
@@ -35188,9 +34714,9 @@
   "twgw0214": {
     "open": true,
     "keepForever": false,
-    "bgm": "05",
+    "bgm": "03",
     "settings": {
-    "disableZoom": true
+    "disableZoom": false
   },
     "intro": {
       "title": "김태원 & 천고운 결혼식에 초대합니다",
@@ -35199,9 +34725,9 @@
       "date": "2027년 2월 14일 일요일 오전 11시 30분",
       "location": "더채플앳청담",
       "message": "사랑이 가장 달콤해지는 날\n저희는 부부가 되려고 합니다.\n귀한 걸음 하시어\n저희의 시작을 함께해 주세요.",
-      "mainImage": "/images/twgw0214/main.jpg",
-      "thumbnail": "/images/twgw0214/thumbnail.jpg",
-      "kakaoThumbnail": "/images/twgw0214/thumbnail_kakao.jpg"
+      "mainImage": "/images/twgw0214/main.jpg?v=1",
+      "thumbnail": "/images/twgw0214/thumbnail.jpg?v=1",
+      "kakaoThumbnail": "/images/twgw0214/thumbnail_kakao.jpg?v=1"
     },
   "parents": {
   "groom": {
@@ -35236,46 +34762,46 @@
       "date": "2027-02-14T11:30:00+09:00"
     },
     "gallery": [
-      "/images/twgw0214/gallery1.jpg",
-      "/images/twgw0214/gallery2.jpg",
-      "/images/twgw0214/gallery3.jpg",
-      "/images/twgw0214/gallery4.jpg",
-      "/images/twgw0214/gallery5.jpg",
-      "/images/twgw0214/gallery6.jpg",
-      "/images/twgw0214/gallery7.jpg",
-      "/images/twgw0214/gallery8.jpg",
-      "/images/twgw0214/gallery9.jpg",
-      "/images/twgw0214/gallery10.jpg",
-      "/images/twgw0214/gallery11.jpg",
-      "/images/twgw0214/gallery12.jpg",
-      "/images/twgw0214/gallery13.jpg",
-      "/images/twgw0214/gallery14.jpg",
-      "/images/twgw0214/gallery15.jpg",
-      "/images/twgw0214/gallery16.jpg",
-      "/images/twgw0214/gallery17.jpg",
-      "/images/twgw0214/gallery18.jpg",
-      "/images/twgw0214/gallery19.jpg",
-      "/images/twgw0214/gallery20.jpg",
-      "/images/twgw0214/gallery21.jpg",
-      "/images/twgw0214/gallery22.jpg",
-      "/images/twgw0214/gallery23.jpg",
-      "/images/twgw0214/gallery24.jpg",
-      "/images/twgw0214/gallery25.jpg",
-      "/images/twgw0214/gallery26.jpg",
-      "/images/twgw0214/gallery27.jpg",
-      "/images/twgw0214/gallery28.jpg",
-      "/images/twgw0214/gallery29.jpg",
-      "/images/twgw0214/gallery30.jpg",
-      "/images/twgw0214/gallery31.jpg",
-      "/images/twgw0214/gallery32.jpg",
-      "/images/twgw0214/gallery33.jpg",
-      "/images/twgw0214/gallery34.jpg",
-      "/images/twgw0214/gallery35.jpg",
-      "/images/twgw0214/gallery36.jpg",
-      "/images/twgw0214/gallery37.jpg",
-      "/images/twgw0214/gallery38.jpg",
-      "/images/twgw0214/gallery39.jpg",
-      "/images/twgw0214/gallery40.jpg"
+      "/images/twgw0214/gallery1.jpg?v=1",
+      "/images/twgw0214/gallery2.jpg?v=1",
+      "/images/twgw0214/gallery3.jpg?v=1",
+      "/images/twgw0214/gallery4.jpg?v=1",
+      "/images/twgw0214/gallery5.jpg?v=1",
+      "/images/twgw0214/gallery6.jpg?v=1",
+      "/images/twgw0214/gallery7.jpg?v=1",
+      "/images/twgw0214/gallery8.jpg?v=1",
+      "/images/twgw0214/gallery9.jpg?v=1",
+      "/images/twgw0214/gallery10.jpg?v=1",
+      "/images/twgw0214/gallery11.jpg?v=1",
+      "/images/twgw0214/gallery12.jpg?v=1",
+      "/images/twgw0214/gallery13.jpg?v=1",
+      "/images/twgw0214/gallery14.jpg?v=1",
+      "/images/twgw0214/gallery15.jpg?v=1",
+      "/images/twgw0214/gallery16.jpg?v=1",
+      "/images/twgw0214/gallery17.jpg?v=1",
+      "/images/twgw0214/gallery18.jpg?v=1",
+      "/images/twgw0214/gallery19.jpg?v=1",
+      "/images/twgw0214/gallery20.jpg?v=1",
+      "/images/twgw0214/gallery21.jpg?v=1",
+      "/images/twgw0214/gallery22.jpg?v=1",
+      "/images/twgw0214/gallery23.jpg?v=1",
+      "/images/twgw0214/gallery24.jpg?v=1",
+      "/images/twgw0214/gallery25.jpg?v=1",
+      "/images/twgw0214/gallery26.jpg?v=1",
+      "/images/twgw0214/gallery27.jpg?v=1",
+      "/images/twgw0214/gallery28.jpg?v=1",
+      "/images/twgw0214/gallery29.jpg?v=1",
+      "/images/twgw0214/gallery30.jpg?v=1",
+      "/images/twgw0214/gallery31.jpg?v=1",
+      "/images/twgw0214/gallery32.jpg?v=1",
+      "/images/twgw0214/gallery33.jpg?v=1",
+      "/images/twgw0214/gallery34.jpg?v=1",
+      "/images/twgw0214/gallery35.jpg?v=1",
+      "/images/twgw0214/gallery36.jpg?v=1",
+      "/images/twgw0214/gallery37.jpg?v=1",
+      "/images/twgw0214/gallery38.jpg?v=1",
+      "/images/twgw0214/gallery39.jpg?v=1",
+      "/images/twgw0214/gallery40.jpg?v=1"
     ],
     "video": {
   "enabled": false,
@@ -35333,8 +34859,8 @@
   },
     "intro": {
       "title": "조성익 & 최기정 결혼식에 초대합니다",
-      "groomName": "조성익",
-      "brideName": "최기정",
+      "groomName": "성익",
+      "brideName": "기정",
       "date": "2026년 12월 26일 토요일 오후 4시",
       "location": "약현동 성당",
       "message": "이 모든 것 위에 사랑을 입으십시오.\n사랑은 완전하게 묶어 주는 끈입니다.\n(콜로 3,14)\n\n누군가를 돕기 위해 내밀던 손이\n어느덧 서로를 향한 손이 되었습니다.\n하느님께서 맺어 주신 사랑의 끈으로\n이제 두 사람이 한 가정을 이루려 합니다.\n함께하시어 축복해 주십시오",
@@ -35446,8 +34972,8 @@
   },
     "intro": {
       "title": "조성익 & 최기정 결혼식에 초대합니다",
-      "groomName": "조성익",
-      "brideName": "최기정",
+      "groomName": "성익",
+      "brideName": "기정",
       "date": "2026년 12월 26일 토요일 오후 4시",
       "location": "약현동 성당",
       "message": "이 모든 것 위에 사랑을 입으십시오.\n사랑은 완전하게 묶어 주는 끈입니다.\n(콜로 3,14)\n\n누군가를 돕기 위해 내밀던 손이\n어느덧 서로를 향한 손이 되었습니다.\n하느님께서 맺어 주신 사랑의 끈으로\n이제 두 사람이 한 가정을 이루려 합니다.\n함께하시어 축복해 주십시오",
@@ -35562,9 +35088,9 @@
       "date": "2026년 12월 12일 토요일 오후 1시",
       "location": "웨스틴 서울 파르나스",
       "message": "한 해의 끝자락,\n저희는 새로운 시작 앞에 섭니다.\n\n서로의 평범한 하루를 사랑하며\n앞으로의 모든 날을 함께하기로 했습니다.\n\n그 소중한 첫날에\n귀한 분들을 모시고자 합니다.",
-      "mainImage": "/images/chonjeong1212/main.jpg",
+      "mainImage": "/images/chonjeong1212/main.jpg?v=1",
       "thumbnail": "/images/chonjeong1212/thumbnail.jpg",
-      "kakaoThumbnail": "/images/chonjeong1212/thumbnail_kakao.jpg"
+      "kakaoThumbnail": "/images/chonjeong1212/thumbnail_kakao.jpg?v=1"
     },
   "parents": {
   "groom": {
@@ -35666,6 +35192,3708 @@
     "rsvp": {
   "enabled": true,
   "sheetId": "1PpHYPhFma3pTvaaIIwCMbcWa6oHaYjBWLvRR5pY0ITs"
+}
+  },
+  "shhj0116": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "08",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "손성현 & 박홍주 결혼식에 초대합니다",
+      "groomName": "손성현",
+      "brideName": "박홍주",
+      "date": "2027년 1월 16일 토요일 오후 6시 30분",
+      "location": "보테가마지오",
+      "message": "여러 계절을 함께하며\n서로를 만나기 전보다\n더 나은 내일을 꿈꾸게 되었습니다.\n\n서로의 부족함은 채워주고,\n빛나는 순간은 아낌없이 응원하며\n매일 조금씩 더 좋은 사람이 되어\n서로의 곁을 지키겠습니다.\n\n저희 두 사람의 새로운 계절이 시작되는 날,\n함께 축복해 주시면 감사하겠습니다.",
+      "mainImage": "/images/shhj0116/main.jpg?v=1",
+      "thumbnail": "/images/shhj0116/thumbnail.jpg?v=1",
+      "kakaoThumbnail": "/images/shhj0116/thumbnail_kakao.jpg?v=1"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "손연원",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "신효순",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "박종호",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이정미",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "손성현", "relation": "신랑", "phone": "010-6671-1246" },
+        { "name": "손연원", "relation": "아버님", "phone": "010-5234-1246" },
+        { "name": "신효순", "relation": "어머님", "phone": "010-2777-1246" }
+],
+      "bride": [
+        { "name": "박홍주", "relation": "신부", "phone": "010-2110-0851" },
+        { "name": "박종호", "relation": "아버님", "phone": "010-3720-3314" },
+        { "name": "이정미", "relation": "어머님", "phone": "010-3966-0851" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-01-16T18:30:00+09:00"
+    },
+    "gallery": [
+      "/images/shhj0116/gallery1.jpg?v=1",
+      "/images/shhj0116/gallery2.jpg?v=1",
+      "/images/shhj0116/gallery3.jpg?v=2",
+      "/images/shhj0116/gallery4.jpg?v=1",
+      "/images/shhj0116/gallery5.jpg?v=1",
+      "/images/shhj0116/gallery6.jpg?v=1",
+      "/images/shhj0116/gallery7.jpg?v=1",
+      "/images/shhj0116/gallery8.jpg?v=1",
+      "/images/shhj0116/gallery9.jpg?v=1",
+      "/images/shhj0116/gallery10.jpg?v=1",
+      "/images/shhj0116/gallery11.jpg?v=1",
+      "/images/shhj0116/gallery12.jpg?v=1",
+      "/images/shhj0116/gallery13.jpg?v=1",
+      "/images/shhj0116/gallery14.jpg?v=1",
+      "/images/shhj0116/gallery15.jpg?v=1",
+      "/images/shhj0116/gallery16.jpg?v=1",
+      "/images/shhj0116/gallery17.jpg?v=1",
+      "/images/shhj0116/gallery18.jpg?v=1",
+      "/images/shhj0116/gallery19.jpg?v=1",
+      "/images/shhj0116/gallery20.jpg?v=1"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "보테가마지오",
+  "address": "G1층 로스타뇨홀\n서울 성동구 서울숲2길 32-14 갤러리아 포레",
+  "lat": 37.545572818727756,
+  "lng": 127.04289835954435,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철 이용 시",
+      "description": "수인분당선 서울숲역 5번출구\n도보 최대 5분\n2호선 뚝섬역 8번출구\n도보 최대 10분"
+    },
+    {
+      "title": "버스 이용 시",
+      "description": "간선버스 : 뚝섬 서울숲 정류장\n141, 145, 148, 463\n간선 / 지선버스 : 성동구민 종합 체육센터 정류장\n121, 2014, 2224, 2413"
+    },
+    {
+      "title": "주차안내",
+      "description": "건물 내 지하 (B3-B7)\n2시간 무료주차 (안내데스크 주차 등록 시)"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "화환",
+    "content": "축하해 주시는 마음만으로도\n충분히 감사하기에\n화환은 정중히 사양하고자 합니다.\n보내주시는 따뜻한 마음만 감사히 받겠습니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "손성현", "bank": "카카오뱅크", "number": "3333-03-909261" },
+        { "name": "손연원", "bank": "국민은행", "number": "447325-91-116419" },
+        { "name": "신효순", "bank": "우리은행", "number": "139-07-3021-12601" }
+      ],
+      "bride": [
+        { "name": "박홍주", "bank": "카카오뱅크", "number": "3333-24-2606672" },
+        { "name": "박종호", "bank": "신협", "number": "132-076-476235" },
+        { "name": "이정미", "bank": "하나은행", "number": "369-910389-09607" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1woSlekmM9CzGgH-j8r52-nzOBrnn3Lgv7wXTjH6SNZE"
+}
+  },
+  "esmk0214": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "/music/custom_esmk0214.mp3",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "오은성 & 이민경 결혼식에 초대합니다",
+      "groomName": "오은성",
+      "brideName": "이민경",
+      "date": "2027년 2월 14일 일요일 오후 12시 30분",
+      "location": "더컨벤션 반포",
+      "message": "매년 2월 14일이 되면\n저희는 이날의 사진첩을 꺼내보며\n인생에서 가장 행복했던\n기억을 떠올릴 것입니다.\n\n그때, 사진 속에\n저희와 함께 웃고 있는\n당신이 있었으면 좋겠습니다.\n\n저희의 새로운 시작을\n따뜻한 눈길로 축복해 주시면\n감사하겠습니다.",
+      "mainImage": "/images/esmk0214/main.jpg",
+      "thumbnail": "/images/esmk0214/thumbnail.jpg",
+      "kakaoThumbnail": "/images/esmk0214/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "오대섭",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "박상숙",
+      "symbol": "none"
+    },
+    "relation": "차남"
+  },
+  "bride": {
+    "father": {
+      "name": "이관수",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "유순금",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "오은성", "relation": "신랑", "phone": "01031214272" },
+        { "name": "오대섭", "relation": "아버님", "phone": "01050044949" },
+        { "name": "박상숙", "relation": "어머님", "phone": "01036102217" }
+],
+      "bride": [
+        { "name": "이민경", "relation": "신부", "phone": "01097997334" },
+        { "name": "이관수", "relation": "아버님", "phone": "01037152233" },
+        { "name": "유순금", "relation": "어머님", "phone": "01062987334" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-02-14T12:30:00+09:00"
+    },
+    "gallery": [
+      "/images/esmk0214/gallery1.jpg",
+      "/images/esmk0214/gallery2.jpg",
+      "/images/esmk0214/gallery3.jpg",
+      "/images/esmk0214/gallery4.jpg",
+      "/images/esmk0214/gallery5.jpg",
+      "/images/esmk0214/gallery6.jpg",
+      "/images/esmk0214/gallery7.jpg",
+      "/images/esmk0214/gallery8.jpg",
+      "/images/esmk0214/gallery9.jpg",
+      "/images/esmk0214/gallery10.jpg",
+      "/images/esmk0214/gallery11.jpg",
+      "/images/esmk0214/gallery12.jpg",
+      "/images/esmk0214/gallery13.jpg",
+      "/images/esmk0214/gallery14.jpg",
+      "/images/esmk0214/gallery15.jpg",
+      "/images/esmk0214/gallery16.jpg",
+      "/images/esmk0214/gallery17.jpg",
+      "/images/esmk0214/gallery18.jpg",
+      "/images/esmk0214/gallery19.jpg",
+      "/images/esmk0214/gallery20.jpg",
+      "/images/esmk0214/gallery21.jpg",
+      "/images/esmk0214/gallery22.jpg"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/U78EAkrncAg",
+  "position": "afterGallery"
+},
+    "map": {
+  "name": "더컨벤션 반포",
+  "address": "2층 그랜드볼룸홀\n서울 서초구 사평대로 108",
+  "lat": 37.49897439189128,
+  "lng": 126.99651349465843,
+  "transport": {
+  "custom": [
+    {
+      "title": "* 지하철 이용 시",
+      "description": "9호선 신반포역 4번 출구\n(반포종합운동장 방향 도보 7분, 셔틀버스 수시 운행)"
+    },
+    {
+      "title": "* 버스 이용 시",
+      "description": "마을 서초10, 서초14, 서초21, 간선142\n(반포종합운동장 하차)\n마을 서초13 (서래마을 입구 하차)"
+    },
+    {
+      "title": "* 자가용 이용 시",
+      "description": "네비게이션 주소 검색\n신주소 - 서초구 사평대로 108\n구주소 - 서초구 반포동 107-3"
+    },
+    {
+      "title": "* 주차안내",
+      "description": "건물내 만차시 외부주차장 안내\n(도보 10분 거리, 셔틀버스 수시 운행)\n주차공간이 협소하오니 되도록 대중교통 or 외부주차장 이용해주시기바랍니다.\n노약자와 임산부는 최대한 내부 주차장으로\n안내하되 만차시 외부 주차장 이용해야하는 점\n양해 부탁드립니다."
+    },
+    {
+      "title": "* 외부주차장 정보",
+      "description": "- 서초구립 반포2동 공영 주차장\n  (도보 10분, 왕복셔틀 7~10분 간격)\n- 서초구민체육센터주차장 (도보 7분, 왕복셔틀 X)"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "화환 안내",
+    "content": "화환은 정중히 사양합니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "오은성", "bank": "카카오", "number": "3333066405564" },
+        { "name": "오대섭", "bank": "농협", "number": "21901166857" },
+        { "name": "박상숙", "bank": "농협", "number": "33312283671" }
+      ],
+      "bride": [
+        { "name": "이민경", "bank": "카카오", "number": "3333123141690" },
+        { "name": "이관수", "bank": "우리", "number": "12823357313002" },
+        { "name": "유순금", "bank": "신한", "number": "110277140970" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "hrhj1212": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "03",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "이형렬 & 김현진 결혼식에 초대합니다",
+      "groomName": "이형렬",
+      "brideName": "김현진",
+      "date": "2026년 12월 12일 토요일 오전 10시 40분",
+      "location": "전주 엔타워컨벤션웨딩홀",
+      "message": "사람들은 겨울을 추운 계절로 기억하지만,\n저희 둘은 가장 따뜻한 계절로 기억합니다.\n\n서로의 시린 손을 꼭 잡아주던 손,\n얼어붙은 하루를 따뜻하게 녹여주던 말.\n그 온기들이 모여 오늘이 되었습니다.\n\n저희가 평생을 약속하는 따뜻한 겨울날,\n소중한 걸음으로 자리를 빛내주시면\n감사하겠습니다.",
+      "mainImage": "/images/hrhj1212/main.jpg",
+      "thumbnail": "/images/hrhj1212/thumbnail.jpg",
+      "kakaoThumbnail": "/images/hrhj1212/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "이재식",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "오혜주",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "김백수",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김영신",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "이형렬", "relation": "신랑", "phone": "010-2915-9857" },
+        { "name": "이재식", "relation": "아버님", "phone": "010-2616-9857" },
+        { "name": "오혜주", "relation": "어머님", "phone": "010-9555-9857" }
+],
+      "bride": [
+        { "name": "김현진", "relation": "신부", "phone": "010-6278-7952" },
+        { "name": "김백수", "relation": "아버님", "phone": "010-2656-9866" },
+        { "name": "김영신", "relation": "어머님", "phone": "010-9638-5882" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-12-12T10:40:00+09:00"
+    },
+    "gallery": [
+      "/images/hrhj1212/gallery1.jpg",
+      "/images/hrhj1212/gallery2.jpg",
+      "/images/hrhj1212/gallery3.jpg",
+      "/images/hrhj1212/gallery4.jpg",
+      "/images/hrhj1212/gallery5.jpg?v=1",
+      "/images/hrhj1212/gallery6.jpg",
+      "/images/hrhj1212/gallery7.jpg?v=1",
+      "/images/hrhj1212/gallery8.jpg",
+      "/images/hrhj1212/gallery9.jpg?v=1",
+      "/images/hrhj1212/gallery10.jpg",
+      "/images/hrhj1212/gallery11.jpg",
+      "/images/hrhj1212/gallery12.jpg?v=1"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "전주 엔타워컨벤션웨딩홀",
+  "address": "2층 카시오페아홀\n전북 전주시 완산구 쑥고개로 242-18",
+  "lat": 35.7980787743823,
+  "lng": 127.092507177025,
+  "transport": {
+  "custom": [
+    {
+      "title": "버스 이용 시 (국립전주박물관 하차)",
+      "description": "- 7-1, 19, 62, 112, 131, 149, 554, 559, 644, 684"
+    },
+    {
+      "title": "택시 이용 시",
+      "description": "- 전주역에서 약 30분\n- 고속/시외버스터미널에서 약 20분 거리"
+    },
+    {
+      "title": "고속도로 이용 시",
+      "description": "- 전주IC에서 1번 국도를 따라 정읍 방향으로 약 10km\n- 남전주IC에서 전주 방향으로 약 8km\n- 남전주IC 및 서전주IC에서 약 15분 거리"
+    },
+    {
+      "title": "주차",
+      "description": "엔타워컨벤션웨딩홀 옆 제1주차장, 제2주차장"
+    }
+]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "이형렬", "bank": "국민은행", "number": "96560985749" },
+        { "name": "이재식", "bank": "수협", "number": "001026169857" },
+        { "name": "오혜주", "bank": "농협", "number": "3021261714191" }
+      ],
+      "bride": [
+        { "name": "김현진", "bank": "농협", "number": "3026278795211" },
+        { "name": "김백수", "bank": "농협", "number": "53101352165082" },
+        { "name": "김영신", "bank": "농협", "number": "53101452119970" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "mcos0116": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "04",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "민철 & 옥수 결혼식에 초대합니다",
+      "groomName": "민철",
+      "brideName": "옥수",
+      "date": "2027년 1월 16일 토요일 오전 11시",
+      "location": "L65호텔웨딩컨벤션",
+      "message": "서로에게 가장 편안한 친구이자\n평생을 함께할 동반자가 되어\n걸어가려 합니다.\n장난스런 웃음 속에서도\n깊은 신뢰를 나누는 부부가 되겠습니다.\n저희의 새로운 시작을 함께 축하해 주세요.",
+      "mainImage": "/images/mcos0116/main.jpg",
+      "thumbnail": "/images/mcos0116/thumbnail.jpg",
+      "kakaoThumbnail": "/images/mcos0116/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "한금옥",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "박진구",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "유길자",
+      "symbol": "none"
+    },
+    "relation": "장녀"
+  }
+},
+    "contacts": {
+      "enabled": false,
+      "groom": [],
+      "bride": []
+    },
+    "calendar": {
+      "date": "2027-01-16T11:00:00+09:00"
+    },
+    "gallery": [
+      "/images/mcos0116/gallery1.jpg",
+      "/images/mcos0116/gallery2.jpg",
+      "/images/mcos0116/gallery3.jpg",
+      "/images/mcos0116/gallery4.jpg",
+      "/images/mcos0116/gallery5.jpg",
+      "/images/mcos0116/gallery6.jpg",
+      "/images/mcos0116/gallery7.jpg",
+      "/images/mcos0116/gallery8.jpg",
+      "/images/mcos0116/gallery9.jpg",
+      "/images/mcos0116/gallery10.jpg",
+      "/images/mcos0116/gallery11.jpg",
+      "/images/mcos0116/gallery12.jpg",
+      "/images/mcos0116/gallery13.jpg",
+      "/images/mcos0116/gallery14.jpg",
+      "/images/mcos0116/gallery15.jpg",
+      "/images/mcos0116/gallery16.jpg",
+      "/images/mcos0116/gallery17.jpg",
+      "/images/mcos0116/gallery18.jpg",
+      "/images/mcos0116/gallery19.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "L65호텔웨딩컨벤션",
+  "address": "컨벤션홀\n서울 동대문구 왕산로 200\n청량리역 롯데캐슬스카이-L65 타워동 6층",
+  "lat": 37.5798905431439,
+  "lng": 127.046161517564,
+  "transport": {
+  "custom": []
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "한금옥", "bank": "하나은행", "number": "756-910441-92207" },
+        { "name": "신민철", "bank": "하나은행", "number": "756-910265-56007" }
+      ],
+      "bride": [
+        { "name": "박진구", "bank": "국민은행", "number": "777-24-0046-610" },
+        { "name": "유길자", "bank": "국민은행", "number": "825-21-0185-316" },
+        { "name": "박옥수", "bank": "하나은행", "number": "591-910444-86007" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "sudh1220": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "08",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "곽성욱 & 황다해 결혼식에 초대합니다",
+      "groomName": "곽성욱",
+      "brideName": "황다해",
+      "date": "2026년 12월 20일 일요일 오후 2시",
+      "location": "그랜드모먼트",
+      "message": "서로의 이름을 부르는 것만으로도\n사랑의 깊이를 확인할 수 있는 두 사람이\n꽃과 나무처럼 걸어와서\n서로의 모든 것이 되기 위해\n오랜 기다림 끝에 혼례식을 치르는 날\n세상은 더욱 아름다워라\n- 이해인, <사랑의 사랑들이여> 中 -\n\n끝과 시작이 맞닿은 계절,\n저희 두 사람의 새로운 출발에\n귀하를 정중히 초대합니다.",
+      "mainImage": "/images/sudh1220/main.jpg",
+      "thumbnail": "/images/sudh1220/thumbnail.jpg",
+      "kakaoThumbnail": "/images/sudh1220/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "곽동운",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "정일연",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "황인석",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "서성자",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": false,
+      "groom": [],
+      "bride": []
+    },
+    "calendar": {
+      "date": "2026-12-20T14:00:00+09:00"
+    },
+    "gallery": [
+      "/images/sudh1220/gallery1.jpg",
+      "/images/sudh1220/gallery2.jpg",
+      "/images/sudh1220/gallery3.jpg",
+      "/images/sudh1220/gallery4.jpg",
+      "/images/sudh1220/gallery5.jpg",
+      "/images/sudh1220/gallery6.jpg",
+      "/images/sudh1220/gallery7.jpg",
+      "/images/sudh1220/gallery8.jpg",
+      "/images/sudh1220/gallery9.jpg",
+      "/images/sudh1220/gallery10.jpg",
+      "/images/sudh1220/gallery11.jpg",
+      "/images/sudh1220/gallery12.jpg",
+      "/images/sudh1220/gallery13.jpg",
+      "/images/sudh1220/gallery14.jpg",
+      "/images/sudh1220/gallery15.jpg",
+      "/images/sudh1220/gallery16.jpg",
+      "/images/sudh1220/gallery17.jpg",
+      "/images/sudh1220/gallery18.jpg",
+      "/images/sudh1220/gallery19.jpg",
+      "/images/sudh1220/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "그랜드모먼트",
+  "address": "6층 시그니처홀\n부산 남구 황령대로 401-9 그랜드모먼트 유스호스텔",
+  "lat": 35.1455935244993,
+  "lng": 129.10026608889,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "2호선 남천역 4번출구 셔틀버스 이용 및 도보 15분"
+    },
+    {
+      "title": "버스",
+      "description": "1. 대남교차로 & 남천역 하차 후 셔틀버스 이용\n(20, 39, 40, 41, 42, 51, 83-1, 83, 108, 131, 155, 1001, 1003)\n2. 동월 보라 아파트 하차 후 도보 5분 (38, 583)"
+    },
+    {
+      "title": "주차",
+      "description": "본 건물 B5층, B1층, 지상 주차장, 타워 주차장 이용"
+    }
+]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "곽동운", "bank": "기업은행", "number": "175-047957-02-019" },
+        { "name": "정일연", "bank": "경남은행", "number": "221-0015-8630-04" },
+        { "name": "곽성욱", "bank": "국민은행", "number": "95172911843" }
+      ],
+      "bride": [
+        { "name": "황인석", "bank": "수협은행", "number": "0010-4664-7002" },
+        { "name": "서성자", "bank": "농협은행", "number": "352-0627-8516-63" },
+        { "name": "황다해", "bank": "기업은행", "number": "088-170537-01-013" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1LuVOqHzIcVUD0gqU0kgDq_TsWWzCO7WOA9UPpZSsUog"
+}
+  },
+  "yhsb0214": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "07",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "남윤호 & 강세빈 결혼식에 초대합니다",
+      "groomName": "남윤호",
+      "brideName": "강세빈",
+      "date": "2027년 2월 14일 일요일 오후 1시 40분",
+      "location": "DMC 타워웨딩",
+      "message": "처음 만난 날부터\n문득 결혼이라는 단어가 떠올랐습니다.\n\n수많은 엇갈림 속에서\n서로의 마음이 닿기까지\n일 년이라는 시간이 흘렀습니다.\n\n그렇게 시작된 우리의 인연은\n이제 평생을 함께하겠다는\n약속이 되었습니다.\n\n앞으로 함께할 날들의 첫 페이지에\n소중한 여러분을 초대합니다.",
+      "mainImage": "/images/yhsb0214/main.jpg",
+      "thumbnail": "/images/yhsb0214/thumbnail.jpg",
+      "kakaoThumbnail": "/images/yhsb0214/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "남국현",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이승연",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "강수동",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "손영진",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": false,
+      "groom": [],
+      "bride": []
+    },
+    "calendar": {
+      "date": "2027-02-14T13:40:00+09:00"
+    },
+    "gallery": [
+      "/images/yhsb0214/gallery1.jpg",
+      "/images/yhsb0214/gallery2.jpg",
+      "/images/yhsb0214/gallery3.jpg",
+      "/images/yhsb0214/gallery4.jpg",
+      "/images/yhsb0214/gallery5.jpg",
+      "/images/yhsb0214/gallery6.jpg",
+      "/images/yhsb0214/gallery7.jpg",
+      "/images/yhsb0214/gallery8.jpg",
+      "/images/yhsb0214/gallery9.jpg",
+      "/images/yhsb0214/gallery10.jpg",
+      "/images/yhsb0214/gallery11.jpg",
+      "/images/yhsb0214/gallery12.jpg",
+      "/images/yhsb0214/gallery13.jpg",
+      "/images/yhsb0214/gallery14.jpg",
+      "/images/yhsb0214/gallery15.jpg",
+      "/images/yhsb0214/gallery16.jpg",
+      "/images/yhsb0214/gallery17.jpg",
+      "/images/yhsb0214/gallery18.jpg",
+      "/images/yhsb0214/gallery19.jpg",
+      "/images/yhsb0214/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "DMC 타워웨딩",
+  "address": "3층 라피네홀\n서울 마포구 성암로 189 디엠씨타워",
+  "lat": 37.57677404533607,
+  "lng": 126.89793381953788,
+  "transport": {
+  "custom": [
+    {
+      "title": "자차",
+      "description": "DMC타워웨딩, 3층 라피네홀 (2시간 무료)"
+    },
+    {
+      "title": "대중교통",
+      "description": "6호선 / 공항철도 / 경의중앙선\n디지털미디어시티 8번출구 → 웨딩타워로 연결"
+    }
+]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "남윤호", "bank": "IBK기업은행", "number": "20813693302011" },
+        { "name": "남국현", "bank": "새마을금고", "number": "9003288209828" },
+        { "name": "이승연", "bank": "우리은행", "number": "1002839016375" }
+      ],
+      "bride": [
+        { "name": "강세빈", "bank": "신한은행", "number": "110361628661" },
+        { "name": "강수동", "bank": "우리은행", "number": "1002341094079" },
+        { "name": "손영진", "bank": "케이뱅크", "number": "100151790093" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1SB6jpTxbf1dm7W527aioDOAfq5CKl5sfnq_dzRYbcEk"
+}
+  },
+  "sysh0110": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "10",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "공석윤 & 양설화 결혼식에 초대합니다",
+      "groomName": "공석윤",
+      "brideName": "양설화",
+      "date": "2027년 1월 10일 일요일 오후 1시 40분",
+      "location": "루이비스 컨벤션 강서점",
+      "message": "다섯 번의 해가 바뀌는 동안\n변함없이 서로의 곁을 지켜온 두 사람이\n새해의 첫 페이지에\n새로운 시작을 담으려 합니다.\n\n그 시작의 자리에 함께해 주신다면\n행복한 기억으로 오래도록 간직하겠습니다.",
+      "mainImage": "/images/sysh0110/main.jpg?v=1",
+      "thumbnail": "/images/sysh0110/thumbnail.jpg?v=1",
+      "kakaoThumbnail": "/images/sysh0110/thumbnail_kakao.jpg?v=1"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "공승열",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "장영례",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "양원철",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "노진순",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "공석윤", "relation": "신랑", "phone": "010-3265-4611" },
+        { "name": "공승열", "relation": "아버님", "phone": "010-9922-4611" },
+        { "name": "장영례", "relation": "어머님", "phone": "010-2290-4611" }
+      ],
+      "bride": [
+        { "name": "양설화", "relation": "신부", "phone": "010-9986-2979" },
+        { "name": "양원철", "relation": "아버님", "phone": "010-8827-6254" },
+        { "name": "노진순", "relation": "어머님", "phone": "010-8872-6254" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-01-10T13:40:00+09:00"
+    },
+    "gallery": [
+      "/images/sysh0110/gallery1.jpg",
+      "/images/sysh0110/gallery2.jpg",
+      "/images/sysh0110/gallery3.jpg?v=1",
+      "/images/sysh0110/gallery4.jpg",
+      "/images/sysh0110/gallery5.jpg",
+      "/images/sysh0110/gallery6.jpg",
+      "/images/sysh0110/gallery7.jpg",
+      "/images/sysh0110/gallery8.jpg",
+      "/images/sysh0110/gallery9.jpg",
+      "/images/sysh0110/gallery10.jpg",
+      "/images/sysh0110/gallery11.jpg",
+      "/images/sysh0110/gallery12.jpg",
+      "/images/sysh0110/gallery13.jpg",
+      "/images/sysh0110/gallery14.jpg",
+      "/images/sysh0110/gallery15.jpg",
+      "/images/sysh0110/gallery16.jpg",
+      "/images/sysh0110/gallery17.jpg",
+      "/images/sysh0110/gallery18.jpg",
+      "/images/sysh0110/gallery19.jpg",
+      "/images/sysh0110/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/HJQ5n-EAgWU",
+  "position": "afterCalendar"
+},
+    "map": {
+  "name": "루이비스 컨벤션 강서점",
+  "address": "서울 강서구 양천로 476, 8층",
+  "lat": 37.5616801906523,
+  "lng": 126.85312839908819,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "9호선 가양역 9번 출구 도보 1분"
+    },
+    {
+      "title": "버스",
+      "description": "간선 652, 660, 672, 673\n지선 6632, 광역 8000, 공항 6008"
+    },
+    {
+      "title": "자가용",
+      "description": "본관 주차장 | 루이비스 컨벤션 강서점\n제 2 주차장 | 가양 아벨테크노 지식산업센터"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "주차 안내",
+    "content": "본관 만차 시\n제2주차장(아벨테크노 지식산업센터)을\n이용해 주시면 감사하겠습니다.\n\n본관 주차장 2시간 무료\n제 2 주차장 3시간 무료"
+  },
+    {
+    "title": "식사 안내",
+    "content": "7층 연회장에\n맛있는 식사가 준비되어 있습니다.\n\n13시부터 미리 식사 가능하오니\n편하신 시간에 이용해 주세요."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "공석윤", "bank": "하나", "number": "850-910315-44107" },
+        { "name": "장영례", "bank": "국민", "number": "055-202-04-106229" }
+      ],
+      "bride": [
+        { "name": "양설화", "bank": "카카오뱅크", "number": "3333-19-0602426" },
+        { "name": "양원철", "bank": "농협", "number": "211-064-56-035790" },
+        { "name": "노진순", "bank": "신한", "number": "110-238-809550" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "shsy1212": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "07",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "조성현 & 윤소연 결혼식에 초대합니다",
+      "groomName": "조성현",
+      "brideName": "윤소연",
+      "date": "2026년 12월 12일 토요일 오후 2시",
+      "location": "합정웨딩시그니처",
+      "message": "함께 가자, 먼 길\n\n너와 함께라면 멀어도 가깝고\n아름답지 않아도 아름다운 길\n나도 그 길 위에서 나무가 되고\n너를 위해 착한 바람이 되고 싶다\n\n— 나태주, 「먼 길」\n\n서로의 따뜻함을 닮아가며\n같은 길을 다정하게 걸어가겠습니다.\n\n귀한 발걸음 하시어\n축복해 주시면 감사하겠습니다.",
+      "mainImage": "/images/shsy1212/main.jpg",
+      "thumbnail": "/images/shsy1212/thumbnail.jpg",
+      "kakaoThumbnail": "/images/shsy1212/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "조세광",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "손경희",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "윤경현",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "최   옥",
+      "symbol": "none"
+    },
+    "relation": "장녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "조성현", "relation": "신랑", "phone": "010-8766-3937" },
+        { "name": "조세광", "relation": "아버님", "phone": "010-7275-3937" },
+        { "name": "손경희", "relation": "어머님", "phone": "010-9607-8083" }
+      ],
+      "bride": [
+        { "name": "윤소연", "relation": "신부", "phone": "010-4947-6766" },
+        { "name": "윤경현", "relation": "아버님", "phone": "010-3622-6766" },
+        { "name": "최옥", "relation": "어머님", "phone": "010-7534-6765" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-12-12T14:00:00+09:00"
+    },
+    "gallery": [
+      "/images/shsy1212/gallery1.jpg?v=1",
+      "/images/shsy1212/gallery2.jpg?v=1",
+      "/images/shsy1212/gallery3.jpg?v=1",
+      "/images/shsy1212/gallery4.jpg?v=1",
+      "/images/shsy1212/gallery5.jpg?v=1",
+      "/images/shsy1212/gallery6.jpg?v=1",
+      "/images/shsy1212/gallery7.jpg?v=1",
+      "/images/shsy1212/gallery8.jpg?v=1",
+      "/images/shsy1212/gallery9.jpg?v=1",
+      "/images/shsy1212/gallery10.jpg?v=1",
+      "/images/shsy1212/gallery11.jpg?v=1",
+      "/images/shsy1212/gallery12.jpg?v=1",
+      "/images/shsy1212/gallery13.jpg?v=1",
+      "/images/shsy1212/gallery14.jpg?v=1",
+      "/images/shsy1212/gallery15.jpg?v=1",
+      "/images/shsy1212/gallery16.jpg?v=1",
+      "/images/shsy1212/gallery17.jpg?v=1",
+      "/images/shsy1212/gallery18.jpg?v=1"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "합정웨딩시그니처",
+  "address": "4층 아너스홀\n서울특별시 마포구 양화로 87",
+  "lat": 37.55257044184424,
+  "lng": 126.91731872982476,
+  "transport": {
+  "custom": [
+    {
+      "title": "[지하철 이용 안내]",
+      "description": "· 2호선·6호선 합정역 하차 후 2번 출구에서\n  도보 약 4분\n· 2호선·공항철도·경의중앙선 홍대입구역 하차 후\n  1번 출구에서 도보 약 11분"
+    },
+    {
+      "title": "[버스 이용 안내]",
+      "description": "🚌 버스 이용 안내\n\n서교동 / 우리은행서교동지점 / 합정역 정류장 하차\n\n🔵 간선버스\n271, 602, 603, 604, 761, 921, N26, N51, N62, N72\n\n🟢 지선버스\n마포08, 마포09, 마포15, 마포16, 5712, 5714, 6712, 6716, 7612, 7734, 7739\n\n🔴 광역버스\n3100, 3100N, 1000, 1100, 1101, 1200, 1300, 1301, 1302, 1601"
+    },
+    {
+      "title": "[자차 이용 안내]",
+      "description": "서울 마포구 양화로 87, 웨딩시그니처\n\n내비게이션에 ‘웨딩시그니처’를 검색해 주세요\n\n주차요원 배치로 안내해 드리고 있습니다"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "[주차 안내]",
+    "content": "주차장은 총 3곳을 이용하실 수 있습니다.\n\n·제1주차장: 웨딩시그니처 본 건물\n·제2주차장: H스퀘어\n(웨딩시그니처 바로 옆 건물)\n·제3주차장: 서교빌딩 주차장\n(웨딩시그니처 건너편 건물)\n\n주차 공간이 혼잡할 수 있어\n가급적 대중교통 이용을 부탁드립니다.\n차량 이용 시 현장 주차 안내원의\n안내에 따라 주차해 주세요.\n\n주차는 입차 시간 기준 2시간 무료입니다.\n\n하객 여러분의 너른 양해 부탁드립니다."
+  },
+    {
+    "title": "[화환 안내]",
+    "content": "저희 예식에는 화환을 정중히 사양합니다.\n사전에 안내받지 못한 화환이 반입될 경우,\n건물 1층 엘리베이터 입구에\n안내문이 게시될 예정입니다."
+  },
+    {
+    "title": "[식사 안내]",
+    "content": "예식 후 식사는 4층 아너스홀 바로 옆에 마련된\n식당을 이용해 주시기 바랍니다.\n감사합니다."
+  },
+    {
+    "title": "[ATM 안내]",
+    "content": "식장 내부에 ATM기는 없습니다.\n정문 오른쪽 20m방향 우리은행 이용바랍니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "조성현", "bank": "신한", "number": "110448727201" },
+        { "name": "조세광", "bank": "신한", "number": "110009330773" },
+        { "name": "손경희", "bank": "농협", "number": "3010114368771" }
+      ],
+      "bride": [
+        { "name": "윤소연", "bank": "신한", "number": "110514910320" },
+        { "name": "윤경현", "bank": "농협", "number": "3510097564203" },
+        { "name": "최옥", "bank": "우체국", "number": "110006185145" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1ksQBwpF9eVKjBJriprANM73fskReuNZnfF6FcHBIQ8M"
+}
+  },
+  "jhyj1122": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "/music/custom_jhyj1122.mp3",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "임정훈 & 황예지 결혼식에 초대합니다",
+      "groomName": "임정훈",
+      "brideName": "황예지",
+      "date": "2026년 11월 22일 일요일 오전 11시",
+      "location": "SG웨딩컨벤션",
+      "message": "혼자 보내는 시간보다\n둘이 함께할 때 웃음이 더 많아지는 저희가\n이제는 서로의 가장 친한 친구이자\n평생의 룸메이트가 되어\n매일매일 유쾌한 일상을 꾸려가려 합니다.\n\n사소한 장난에도 함께 크게 웃고\n때로는 진지하게 서로의 내일을 응원하며\n지루할 틈 없이 즐겁게 살겠습니다.\n\n저희의 유쾌하고 사랑스러운 시작을\n함께 축하해 주시면 감사하겠습니다.",
+      "mainImage": "/images/jhyj1122/main.jpg",
+      "thumbnail": "/images/jhyj1122/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jhyj1122/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "임승재",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이주혜",
+      "symbol": "none"
+    },
+    "relation": "차남"
+  },
+  "bride": {
+    "father": {
+      "name": "황덕기",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "",
+      "symbol": "none"
+    },
+    "relation": "장녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "임정훈", "relation": "신랑", "phone": "010-7578-3580" },
+        { "name": "임승재", "relation": "아버님", "phone": "010-4690-3586" },
+        { "name": "이주혜", "relation": "어머님", "phone": "010-9948-3580" }
+      ],
+      "bride": [
+        { "name": "황예지", "relation": "신부", "phone": "010-5602-7642" },
+        { "name": "황덕기", "relation": "아버님", "phone": "010-8025-0336" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-11-22T11:00:00+09:00"
+    },
+    "gallery": [
+      "/images/jhyj1122/gallery1.jpg",
+      "/images/jhyj1122/gallery2.jpg",
+      "/images/jhyj1122/gallery3.jpg",
+      "/images/jhyj1122/gallery4.jpg",
+      "/images/jhyj1122/gallery5.jpg",
+      "/images/jhyj1122/gallery6.jpg",
+      "/images/jhyj1122/gallery7.jpg",
+      "/images/jhyj1122/gallery8.jpg",
+      "/images/jhyj1122/gallery9.jpg",
+      "/images/jhyj1122/gallery10.jpg",
+      "/images/jhyj1122/gallery11.jpg",
+      "/images/jhyj1122/gallery12.jpg",
+      "/images/jhyj1122/gallery13.jpg",
+      "/images/jhyj1122/gallery14.jpg",
+      "/images/jhyj1122/gallery15.jpg",
+      "/images/jhyj1122/gallery16.jpg",
+      "/images/jhyj1122/gallery17.jpg",
+      "/images/jhyj1122/gallery18.jpg",
+      "/images/jhyj1122/gallery19.jpg",
+      "/images/jhyj1122/gallery20.jpg",
+      "/images/jhyj1122/gallery21.jpg",
+      "/images/jhyj1122/gallery22.jpg",
+      "/images/jhyj1122/gallery23.jpg",
+      "/images/jhyj1122/gallery24.jpg"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/li6tqFVIjDw",
+  "position": "afterCalendar"
+},
+    "map": {
+  "name": "SG웨딩컨벤션",
+  "address": "1층 라베아툼\n경기도 평택시 경기대로 1376번길 22 (서정동147-1)",
+  "lat": 37.0685523409256,
+  "lng": 127.065762824184,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "1호선 서정리역 하차 후 1번 출구"
+    },
+    {
+      "title": "버스",
+      "description": "시내버스 1311 (송탄출장소 하차)"
+    },
+    {
+      "title": "주차",
+      "description": "SG웨딩컨벤션 지상 주차장 / 송탄출장소 주차장"
+    }
+]
+}
+},
+"information": [
+    {
+    "title": "식사 안내",
+    "content": "본관 2층 연회장에서 뷔페로 준비되어있습니다.\n식권은 1층 축의대에서 수령해 주세요 ♡"
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "임정훈", "bank": "카카오뱅크", "number": "3333-38-5761953" },
+        { "name": "임승재", "bank": "농협", "number": "171256-56-090418" },
+        { "name": "이주혜", "bank": "농협", "number": "351-1388-6078-13" }
+      ],
+      "bride": [
+        { "name": "황예지", "bank": "카카오뱅크", "number": "3333-20-5128945" },
+        { "name": "황덕기", "bank": "기업", "number": "010-8462-0336" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1q16FV-8UAvgSONRv71j6_vF4NQLNoPqYx0GBspY70T4"
+}
+  },
+  "jhar1219": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "09",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "양재형 & 조아라 결혼식에 초대합니다",
+      "groomName": "양재형",
+      "brideName": "조아라",
+      "date": "2026년 12월 19일 토요일 오전 11시",
+      "location": "설악웨딩타운",
+      "message": "겨울이 깊어가는 어느 날,\n각자의 길을 걸어온 두 사람이\n이제 같은 방향을 바라보며 살아가려 합니다.\n\n서로를 아끼고 존중하는 마음으로\n한 가정을 이루는 뜻깊은 자리에\n소중한 분들을 모시고자 합니다.",
+      "mainImage": "/images/jhar1219/main.jpg",
+      "thumbnail": "/images/jhar1219/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jhar1219/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "양만호",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이옥임",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "조상원",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김현희",
+      "symbol": "none"
+    },
+    "relation": "장녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "양재형", "relation": "신랑", "phone": "010-6516-5999" },
+        { "name": "양만호", "relation": "아버님", "phone": "010-6235-9460" },
+        { "name": "이옥임", "relation": "어머님", "phone": "010-8401-9890" }
+      ],
+      "bride": [
+        { "name": "조아라", "relation": "신부", "phone": "010-8415-9201" },
+        { "name": "조상원", "relation": "아버님", "phone": "010-3683-5878" },
+        { "name": "김현희", "relation": "어머님", "phone": "010-6670-5640" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-12-19T11:00:00+09:00"
+    },
+    "gallery": [
+      "/images/jhar1219/gallery1.jpg",
+      "/images/jhar1219/gallery2.jpg",
+      "/images/jhar1219/gallery3.jpg",
+      "/images/jhar1219/gallery4.jpg",
+      "/images/jhar1219/gallery5.jpg",
+      "/images/jhar1219/gallery6.jpg",
+      "/images/jhar1219/gallery7.jpg",
+      "/images/jhar1219/gallery8.jpg",
+      "/images/jhar1219/gallery9.jpg",
+      "/images/jhar1219/gallery10.jpg",
+      "/images/jhar1219/gallery11.jpg",
+      "/images/jhar1219/gallery12.jpg",
+      "/images/jhar1219/gallery13.jpg",
+      "/images/jhar1219/gallery14.jpg",
+      "/images/jhar1219/gallery15.jpg",
+      "/images/jhar1219/gallery16.jpg",
+      "/images/jhar1219/gallery17.jpg",
+      "/images/jhar1219/gallery18.jpg",
+      "/images/jhar1219/gallery19.jpg",
+      "/images/jhar1219/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "설악웨딩타운",
+  "address": "2층 크리스탈 가든\n충남 당진시 남부로 122",
+  "lat": 36.88398665866708,
+  "lng": 126.6297605293049,
+  "transport": {
+  "custom": [
+    {
+      "title": "고속버스",
+      "description": "당진터미널 택시 10분 소요"
+    },
+    {
+      "title": "자차",
+      "description": "설악웨딩타운 주차장 이용"
+    }
+]
+}
+},
+"information": [
+    {
+    "title": "식사 안내",
+    "content": "식사는 축의대에서 수령하신\n식권 제출 후 이용 가능합니다.\n식사가 어려우신 경우,\n식권을 지참하여 1층 답례품 교환처에서\n답례품으로 교환해 주시기 바랍니다."
+  },
+    {
+    "title": "주차 안내",
+    "content": "주차장이 협소하오나 안내요원에 따라\n외부주차 이용이 가능합니다.\n너그러운 마음으로 이해해 주시면\n감사하겠습니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "양재형", "bank": "국민", "number": "010-6516-5999" },
+        { "name": "양만호", "bank": "농협", "number": "302-0236-0665-81" },
+        { "name": "이옥임", "bank": "우리", "number": "395-08-003245" }
+      ],
+      "bride": [
+        { "name": "조아라", "bank": "농협", "number": "521013-56-061017" },
+        { "name": "조상원", "bank": "농협", "number": "521035-51-010504" },
+        { "name": "김현희", "bank": "농협", "number": "521035-52-032025" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1vegkgq1I2KmfuLkRkoloEDRRoLUTWZPcLPQgxzz7nN0"
+}
+  },
+  "jhar1219_b": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "09",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "양재형 & 조아라 결혼식 피로연에 초대합니다",
+      "groomName": "양재형",
+      "brideName": "조아라",
+      "date": "2026년 12월 5일 토요일 오후 5시부터",
+      "location": "르네상스웨딩홀",
+      "message": "저희 딸(조아라)의 결혼식이\n충남 당진에서 진행되는 관계로,\n먼 걸음이 부담스러우실 분들을 위해\n고창에서 피로연 자리를 마련하였습니다.\n귀한 걸음 하시어 축하해 주시면\n큰 기쁨과 감사로 간직하겠습니다.",
+      "mainImage": "/images/jhar1219/main_b.jpg",
+      "thumbnail": "/images/jhar1219/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jhar1219/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "양만호",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이옥임",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "조상원",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김현희",
+      "symbol": "none"
+    },
+    "relation": "장녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [],
+      "bride": [
+        { "name": "조아라", "relation": "신부", "phone": "010-8415-9201" },
+        { "name": "조상원", "relation": "아버님", "phone": "010-3683-5878" },
+        { "name": "김현희", "relation": "어머님", "phone": "010-6670-5640" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-12-05T17:00:00+09:00"
+    },
+    "gallery": [
+      "/images/jhar1219/gallery1.jpg",
+      "/images/jhar1219/gallery2.jpg",
+      "/images/jhar1219/gallery3.jpg",
+      "/images/jhar1219/gallery4.jpg",
+      "/images/jhar1219/gallery5.jpg",
+      "/images/jhar1219/gallery6.jpg",
+      "/images/jhar1219/gallery7.jpg",
+      "/images/jhar1219/gallery8.jpg",
+      "/images/jhar1219/gallery9.jpg",
+      "/images/jhar1219/gallery10.jpg",
+      "/images/jhar1219/gallery11.jpg",
+      "/images/jhar1219/gallery12.jpg",
+      "/images/jhar1219/gallery13.jpg",
+      "/images/jhar1219/gallery14.jpg",
+      "/images/jhar1219/gallery15.jpg",
+      "/images/jhar1219/gallery16.jpg",
+      "/images/jhar1219/gallery17.jpg",
+      "/images/jhar1219/gallery18.jpg",
+      "/images/jhar1219/gallery19.jpg",
+      "/images/jhar1219/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "르네상스웨딩홀·뷔페",
+  "address": "전북 고창군 고창읍 중앙로151",
+  "lat": 35.43560032665114,
+  "lng": 126.69184564114293,
+  "transport": {
+  "custom": [
+    {
+      "title": "고속버스",
+      "description": "고창터미널 택시 5분 소요"
+    },
+    {
+      "title": "자차",
+      "description": "르네상스웨딩홀 주차장 이용"
+    }
+]
+}
+},
+"information": [
+    {
+    "title": "본 예식 안내",
+    "content": "일시 : 2026년 12월 19일(토) 오전 11시\n장소 : 설악웨딩타운 2층 크리스탈 가든\n주소 : 충남 당진시 남부로 122"
+  }
+],
+    "accounts": {
+      "groom": [],
+      "bride": [
+        { "name": "조상원", "bank": "농협", "number": "521035-51-010504" },
+        { "name": "김현희", "bank": "농협", "number": "521035-52-032025" },
+        { "name": "조아라", "bank": "농협", "number": "521013-56-061017" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "smse0221": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "10",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "우성민 & 유성은 결혼식에 초대합니다",
+      "groomName": "우성민",
+      "brideName": "유성은",
+      "date": "2027년 2월 21일 일요일 오후 2시 30분",
+      "location": "송도 메리빌리아",
+      "message": "매일의 작은 소란을 유쾌히 함께할 수 있는\n평생의 짝꿍을 만났습니다\n\n저희의 두 사람이 하나 되는날,\n곁에서 지켜봐 주신\n소중한 분들을 초대합니다",
+      "mainImage": "/images/smse0221/main.jpg",
+      "thumbnail": "/images/smse0221/thumbnail.jpg",
+      "kakaoThumbnail": "/images/smse0221/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "우병래",
+      "symbol": "flower"
+    },
+    "mother": {
+      "name": "강정애",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "유신열",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "정복희",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "우성민", "relation": "신랑", "phone": "01066490963" },
+        { "name": "강정애", "relation": "어머님", "phone": "01087930126" }
+      ],
+      "bride": [
+        { "name": "유성은", "relation": "신부", "phone": "01057718645" },
+        { "name": "유신열", "relation": "아버님", "phone": "01063245881" },
+        { "name": "정복희", "relation": "어머님", "phone": "01043070424" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-02-21T14:30:00+09:00"
+    },
+    "gallery": [
+      "/images/smse0221/gallery1.jpg",
+      "/images/smse0221/gallery2.jpg",
+      "/images/smse0221/gallery3.jpg",
+      "/images/smse0221/gallery4.jpg",
+      "/images/smse0221/gallery5.jpg",
+      "/images/smse0221/gallery6.jpg",
+      "/images/smse0221/gallery7.jpg",
+      "/images/smse0221/gallery8.jpg",
+      "/images/smse0221/gallery9.jpg",
+      "/images/smse0221/gallery10.jpg",
+      "/images/smse0221/gallery11.jpg",
+      "/images/smse0221/gallery12.jpg",
+      "/images/smse0221/gallery13.jpg",
+      "/images/smse0221/gallery14.jpg",
+      "/images/smse0221/gallery15.jpg",
+      "/images/smse0221/gallery16.jpg",
+      "/images/smse0221/gallery17.jpg",
+      "/images/smse0221/gallery18.jpg",
+      "/images/smse0221/gallery19.jpg",
+      "/images/smse0221/gallery20.jpg",
+      "/images/smse0221/gallery21.jpg",
+      "/images/smse0221/gallery22.jpg",
+      "/images/smse0221/gallery23.jpg",
+      "/images/smse0221/gallery24.jpg",
+      "/images/smse0221/gallery25.jpg",
+      "/images/smse0221/gallery26.jpg?v=1",
+      "/images/smse0221/gallery27.jpg",
+      "/images/smse0221/gallery28.jpg",
+      "/images/smse0221/gallery29.jpg",
+      "/images/smse0221/gallery30.jpg"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/lthzmlNP_JY",
+  "position": "afterCalendar"
+},
+    "map": {
+  "name": "송도 메리빌리아",
+  "address": "2층 셀레스메리홀\n인천 연수구 송도과학로16번길 33-1",
+  "lat": 37.38157405113319,
+  "lng": 126.65985451148313,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "인천1호선 테크노파크역 2번 출구 (도보3분)"
+    },
+    {
+      "title": "자가용",
+      "description": "네비게이션 이용시 : 송도 메리빌리아를 입력해주세요"
+    },
+    {
+      "title": "주차장",
+      "description": "송도테크노파크IT센터 주차장\n만차시 송도트리플스트리트A동~D동 지하주차장 가능"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "화환 안내",
+    "content": "화환은 정중히 사양하오니\n너그러운 양해 부탁드립니다.\n축하해 주시는 따뜻한 마음만\n감사히 받겠습니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "우성민", "bank": "농협은행", "number": "356-0018-8989-33" },
+        { "name": "강정애", "bank": "농협은행", "number": "352-1018-4924-23" }
+      ],
+      "bride": [
+        { "name": "유성은", "bank": "신한은행", "number": "110-477-669601" },
+        { "name": "유신열", "bank": "국민은행", "number": "208-21-0624-592" },
+        { "name": "정복희", "bank": "우리은행", "number": "306-08-035127" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "shjm0117": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "06",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "조수환 & 이지민 결혼식에 초대합니다",
+      "groomName": "조수환",
+      "brideName": "이지민",
+      "date": "2027년 1월 17일 일요일 오후 12시",
+      "location": "그랜드 하얏트 서울",
+      "message": "서로에게 소중한 인연이 되어\n이제 같은 길을 함께 걸어가려 합니다.\n\n뜻깊은 자리에 함께 하시어\n저희의 첫걸음을 축복해 주시면\n감사하겠습니다.",
+      "mainImage": "/images/shjm0117/main.jpg?v=1",
+      "thumbnail": "/images/shjm0117/thumbnail.jpg",
+      "kakaoThumbnail": "/images/shjm0117/thumbnail_kakao.jpg?v=1"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "조동현",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "정인옥",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "이근호",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이명진",
+      "symbol": "none"
+    },
+    "relation": "장녀"
+  }
+},
+    "contacts": {
+      "enabled": false,
+      "groom": [],
+      "bride": []
+    },
+    "calendar": {
+      "date": "2027-01-17T12:00:00+09:00"
+    },
+    "gallery": [],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "그랜드 하얏트 서울",
+  "address": "그랜드 볼룸\n서울시 용산구 소월로 322",
+  "lat": 37.539444767461234,
+  "lng": 126.99708075146782,
+  "transport": {
+  "custom": [
+    {
+      "title": "주차",
+      "description": "호텔 내 주차 3시간 무료"
+    },
+    {
+      "title": "대구",
+      "description": "동대구역 오전 8:20 KTX 출발"
+    },
+    {
+      "title": "셔틀",
+      "description": "한강진역 2번 출구 ↔ 호텔"
+    },
+    {
+      "title": "지하철",
+      "description": "6호선 한강진역 2번 출구 → 405번 버스 이용"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "참석 안내",
+    "content": "본 예식은 지정 좌석제로 진행됩니다.\n\n원활한 좌석 배정 및 식사 준비를 위해\nRSVP를 통해 참석 여부와 참석자분 성함을\n미리 알려주시기 바랍니다.\n\n좌석은 초대받으신 분 한해 준비되는 점\n너른 양해 부탁드립니다."
+  },
+  {
+    "title": "화환 안내",
+    "content": "축하 화환은 정중히 사양합니다."
+  }
+],
+    "accounts": {
+      "groom": [],
+      "bride": []
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1e80hnDmigRa28Wvq51DiQoZdlLFV3HO29rMkerx5m1k"
+}
+  },
+  "jymj0403": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "10",
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "이재영 & 김민정 결혼식에 초대합니다",
+      "groomName": "이재영",
+      "brideName": "김민정",
+      "date": "2027년 4월 3일 토요일 오후 1시",
+      "location": "경동교회 본당",
+      "message": "\"사랑하지 않고 스쳐 갈 수도 있었는데\n사랑일지도 모른다고 걸음을 멈춰준\n그 사람이 정녕 고맙다고\"\n-양귀자<모순>-\n\n수많은 우연 가운데 서로를 알아본 두사람이\n평생 서로의 곁에 머물기로 했습니다.\n그 시작의 자리에 함께해 주세요.",
+      "mainImage": "/images/jymj0403/main.jpg",
+      "thumbnail": "/images/jymj0403/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jymj0403/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "이용식",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "서정미",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "김강중",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이온표",
+      "symbol": "go"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "이재영", "relation": "신랑", "phone": "010-4691-3928" },
+        { "name": "이용식", "relation": "아버님", "phone": "010-5033-5113" },
+        { "name": "서정미", "relation": "어머님", "phone": "010-5830-3423" }
+      ],
+      "bride": [
+        { "name": "김민정", "relation": "신부", "phone": "010-3078-0068" },
+        { "name": "김강중", "relation": "아버님", "phone": "010-5337-4316" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-04-03T13:00:00+09:00"
+    },
+    "gallery": [
+      "/images/jymj0403/gallery1.jpg",
+      "/images/jymj0403/gallery2.jpg",
+      "/images/jymj0403/gallery3.jpg",
+      "/images/jymj0403/gallery4.jpg",
+      "/images/jymj0403/gallery5.jpg",
+      "/images/jymj0403/gallery6.jpg",
+      "/images/jymj0403/gallery7.jpg",
+      "/images/jymj0403/gallery8.jpg",
+      "/images/jymj0403/gallery9.jpg",
+      "/images/jymj0403/gallery10.jpg",
+      "/images/jymj0403/gallery11.jpg",
+      "/images/jymj0403/gallery12.jpg",
+      "/images/jymj0403/gallery13.jpg",
+      "/images/jymj0403/gallery14.jpg",
+      "/images/jymj0403/gallery15.jpg",
+      "/images/jymj0403/gallery16.jpg",
+      "/images/jymj0403/gallery17.jpg",
+      "/images/jymj0403/gallery18.jpg",
+      "/images/jymj0403/gallery19.jpg",
+      "/images/jymj0403/gallery20.jpg",
+      "/images/jymj0403/gallery21.jpg",
+      "/images/jymj0403/gallery22.jpg",
+      "/images/jymj0403/gallery23.jpg",
+      "/images/jymj0403/gallery24.jpg",
+      "/images/jymj0403/gallery25.jpg",
+      "/images/jymj0403/gallery26.jpg",
+      "/images/jymj0403/gallery27.jpg",
+      "/images/jymj0403/gallery28.jpg"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/PTt9DK-Kr_o",
+  "position": "afterGallery"
+},
+    "map": {
+  "name": "경동교회 본당",
+  "address": "서울 중구 장충단로 204 경동교회",
+  "lat": 37.5630867788126,
+  "lng": 127.007203087935,
+  "transport": {
+  "custom": [
+    {
+      "title": "",
+      "description": "※ 주차장소가 매우 협소하오니 가급적 대중교통을\n이용해주시면 감사하겠습니다."
+    },
+    {
+      "title": "<지하철>",
+      "description": "2, 4, 5호선 동대문역사문화공원역 4번 출구\n3호선 동대입구역 3번 출구"
+    },
+    {
+      "title": "<버스>",
+      "description": "[지선] 7212, [간선] 144, 301, 420"
+    },
+    {
+      "title": "<주차>",
+      "description": "장충 민영주차장(장충동 주민센터 근처)"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "<식사 안내>",
+    "content": "귀한 발걸음을 해주시는 하객 여러분을 위해,\n예식 시작 1시간 30분 전(오전 11시30분)부터\n식사가 준비될 예정입니다.\n편안한 시간에 오셔서 여유롭게\n식사를 먼저 즐겨주시길 바랍니다."
+  },
+  {
+    "title": "<ATM 안내>",
+    "content": "교회 내부에는 ATM이 마련되어 있지 않으니,\n필요하신 경우 오시는 길에 위치한\n동대문역사문화공원역 또는\n동대입구역 역사 내 ATM 또는\n인근 은행을 미리 이용해 주시면\n감사하겠습니다."
+  },
+  {
+    "title": "<주차장 안내>",
+    "content": "장충 민영주차장(장충동 주민센터 근처)\n※ 주차장이 협소하오니 가급적\n대중교통 이용을 부탁드립니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "이재영", "bank": "카카오뱅크", "number": "3333-15-3444812" },
+        { "name": "이용식", "bank": "토스뱅크", "number": "1000-0256-5696" },
+        { "name": "서정미", "bank": "농협", "number": "352-0374-4370-93" }
+      ],
+      "bride": [
+        { "name": "김민정", "bank": "카카오뱅크", "number": "3333-12-3108142" },
+        { "name": "김강중", "bank": "하나은행", "number": "218-910508-30207" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "sidk0214": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "08",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "박상일 & 이다경 결혼식에 초대합니다",
+      "groomName": "박상일",
+      "brideName": "이다경",
+      "date": "2027년 2월 14일 일요일 오후 12시",
+      "location": "더 바실리움",
+      "message": "사랑을 고백하는 2월의 어느 날,\n저희는 평생을 약속하려 합니다.\n\n서로의 가장 든든한 편이 되어\n따뜻한 날들을 함께 만들어 가겠습니다.\n\n귀한 걸음으로 축복해 주시면\n그 마음 오래도록 간직하겠습니다.",
+      "mainImage": "/images/sidk0214/main.jpg",
+      "thumbnail": "/images/sidk0214/thumbnail.jpg",
+      "kakaoThumbnail": "/images/sidk0214/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "박종규",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "손도화",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "이부원",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "류영랑",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "박상일", "relation": "신랑", "phone": "010-5649-5993" }
+      ],
+      "bride": [
+        { "name": "이다경", "relation": "신부", "phone": "010-3372-1820" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-02-14T12:00:00+09:00"
+    },
+    "gallery": [
+      "/images/sidk0214/gallery1.jpg?v=2",
+      "/images/sidk0214/gallery2.jpg?v=2",
+      "/images/sidk0214/gallery3.jpg?v=2",
+      "/images/sidk0214/gallery4.jpg?v=2",
+      "/images/sidk0214/gallery5.jpg?v=2",
+      "/images/sidk0214/gallery6.jpg?v=2",
+      "/images/sidk0214/gallery7.jpg?v=2",
+      "/images/sidk0214/gallery8.jpg?v=2",
+      "/images/sidk0214/gallery9.jpg?v=2",
+      "/images/sidk0214/gallery10.jpg?v=2",
+      "/images/sidk0214/gallery11.jpg?v=2",
+      "/images/sidk0214/gallery12.jpg?v=2",
+      "/images/sidk0214/gallery13.jpg?v=2",
+      "/images/sidk0214/gallery14.jpg?v=2",
+      "/images/sidk0214/gallery15.jpg?v=2"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "더 바실리움",
+  "address": "8층 단독홀\n경기 성남시 분당구 양현로 322",
+  "lat": 37.4131760326551,
+  "lng": 127.123339863198,
+  "transport": {
+  "custom": [
+    {
+      "title": "셔틀버스",
+      "description": "야탑역 4번 출구 택시 승강장 앞 (15분 간격) "
+    },
+    {
+      "title": "자가용",
+      "description": "[네비게이션]\n\"더 바실리움\" 또는 경기 성남시 분당구 양현로 322\n(코리아 디자인센터) 검색\n[주차안내]\n건물 주차장 이용 (2시간 무료)"
+    }
+]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "박종규", "bank": "농협", "number": "333053-52-059402" },
+        { "name": "손도화", "bank": "농협", "number": "255-12-564583" },
+        { "name": "박상일", "bank": "신한", "number": "110-354-717754" }
+      ],
+      "bride": [
+        { "name": "이부원", "bank": "우리", "number": "1002-147-398172" },
+        { "name": "류영랑", "bank": "농협", "number": "352-026-1073343" },
+        { "name": "이다경", "bank": "신한", "number": "110-352-445782" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1uWB_sjRgmyGKRmWKdgAcelVMea6GU7wgEEYFqXNnXHc"
+}
+  },
+  "khyj1226": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "09",
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "박건현 & 김예진 결혼식에 초대합니다",
+      "groomName": "박건현",
+      "brideName": "김예진",
+      "date": "2027년 4월 17일 토요일 오후 5시 30분",
+      "location": "메종디탈리",
+      "message": "낯선 미국의 캠퍼스에서 만나\n아홉 해의 시간을 함께한 우리.\n\n이제 연인을 넘어 평생의 동반자로\n함께할 모든 날을 약속합니다.\n\n저희의 새로운 시작을 축복해 주세요.",
+      "mainImage": "/images/khyj1226/main.jpg",
+      "thumbnail": "/images/khyj1226/thumbnail.jpg",
+      "kakaoThumbnail": "/images/khyj1226/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "박남식",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "홍정민",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "김용춘",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이현정",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "박건현", "relation": "신랑", "phone": "010-4826-3711" },
+        { "name": "박남식", "relation": "아버님", "phone": "010-3612-3711" },
+        { "name": "홍정민", "relation": "어머님", "phone": "010-9066-1221" }
+      ],
+      "bride": [
+        { "name": "김예진", "relation": "신부", "phone": "010-6440-6760" },
+        { "name": "김용춘", "relation": "아버님", "phone": "010-9137-6760" },
+        { "name": "이현정", "relation": "어머님", "phone": "010-3182-6760" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-04-17T17:30:00+09:00"
+    },
+    "gallery": [
+      "/images/khyj1226/gallery1.jpg",
+      "/images/khyj1226/gallery2.jpg",
+      "/images/khyj1226/gallery3.jpg",
+      "/images/khyj1226/gallery4.jpg",
+      "/images/khyj1226/gallery5.jpg",
+      "/images/khyj1226/gallery6.jpg",
+      "/images/khyj1226/gallery7.jpg",
+      "/images/khyj1226/gallery8.jpg",
+      "/images/khyj1226/gallery9.jpg",
+      "/images/khyj1226/gallery10.jpg",
+      "/images/khyj1226/gallery11.jpg",
+      "/images/khyj1226/gallery12.jpg",
+      "/images/khyj1226/gallery13.jpg",
+      "/images/khyj1226/gallery14.jpg",
+      "/images/khyj1226/gallery15.jpg",
+      "/images/khyj1226/gallery16.jpg",
+      "/images/khyj1226/gallery17.jpg",
+      "/images/khyj1226/gallery18.jpg",
+      "/images/khyj1226/gallery19.jpg",
+      "/images/khyj1226/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "메종디탈리",
+  "address": "경기도 성남시 수정구 시흥동 63-5",
+  "lat": 37.4195884386844,
+  "lng": 127.107817206224,
+  "transport": {
+  "custom": [
+    {
+      "title": "버스 이용 시",
+      "description": "성남농협영농종합지원센터 하차 (도보 5분)\n노선 : 9800 / 9400 / 9408"
+    },
+    {
+      "title": "Shuttle Bus",
+      "description": "수서역 6번 출구 앞에서\n안내요원의 도움을 받아 탑승하실 수 있습니다.\n예식 1시간 전부터 약 15분 간격으로 운행됩니다."
+    },
+    {
+      "title": "Parking",
+      "description": "입구부터 배치된 주차요원의 안내에 따라\n주차하실 수 있습니다.\n만차 시 성남시청 주차장을 안내드리며,\n원활한 이동을 위해 셔틀버스 또는\n택시 이용을 권장드립니다."
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "Welcome Reception",
+    "content": "예식 1시간 전부터 신랑·신부와 함께하는\nWelcome Reception이 진행됩니다.\n소중한 분들과 인사를 나누는 시간에\n여유 있게 참석해 주시기 바랍니다."
+  },
+    {
+    "title": "After Party",
+    "content": "식사 후 메종디탈리 별관 B1층에서\n신랑·신부와 함께하는\nAfter Party가 진행됩니다.\n다양한 주류와 함께\n즐거운 시간으로 마무리해 주세요."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "박남식", "bank": "하나은행", "number": "559-910077-31007" },
+        { "name": "홍정민", "bank": "하나은행", "number": "469-910184-28007" },
+        { "name": "박건현", "bank": "하나은행", "number": "282-910380-19607" }
+      ],
+      "bride": [
+        { "name": "김용춘", "bank": "신한은행", "number": "110-030-084830" },
+        { "name": "이현정", "bank": "국민은행", "number": "489701-01-594593" },
+        { "name": "김예진", "bank": "하나은행", "number": "118-910339-67407" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1gF6Cs7sjoJV4M7028ABFBt-1yLqRK6iQZiP91zlTYNE"
+}
+  },
+  "hbsi0425": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "01",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "조현배 & 이소이 결혼식에 초대합니다",
+      "groomName": "조현배",
+      "brideName": "이소이",
+      "date": "2027년 4월 25일 일요일 오후 12시",
+      "location": "시그니엘 부산",
+      "message": "살랑이는 봄바람과 함께\n저희 두 사람이\n평생의 동반자가 되려 합니다.\n새 출발을 맞이하는\n소중한 자리에 귀한 걸음으로\n자리를 빛내 주시면 감사하겠습니다.",
+      "mainImage": "/images/hbsi0425/main.jpg?v=1",
+      "thumbnail": "/images/hbsi0425/thumbnail.jpg",
+      "kakaoThumbnail": "/images/hbsi0425/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "조웅래",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "윤미희",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "이용범",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "정희숙",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "조현배", "relation": "신랑", "phone": "010-2864-2928" },
+        { "name": "조웅래", "relation": "아버님", "phone": "010-6681-4050" },
+        { "name": "윤미희", "relation": "어머님", "phone": "010-6690-2928" }
+      ],
+      "bride": [
+        { "name": "이소이", "relation": "신부", "phone": "010-8525-3652" },
+        { "name": "이용범", "relation": "아버님", "phone": "010-3592-3651" },
+        { "name": "정희숙", "relation": "어머님", "phone": "010-4442-3652" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-04-25T12:00:00+09:00"
+    },
+    "gallery": [
+      "/images/hbsi0425/gallery1.jpg",
+      "/images/hbsi0425/gallery2.jpg",
+      "/images/hbsi0425/gallery3.jpg",
+      "/images/hbsi0425/gallery4.jpg",
+      "/images/hbsi0425/gallery5.jpg",
+      "/images/hbsi0425/gallery6.jpg",
+      "/images/hbsi0425/gallery7.jpg",
+      "/images/hbsi0425/gallery8.jpg",
+      "/images/hbsi0425/gallery9.jpg",
+      "/images/hbsi0425/gallery10.jpg",
+      "/images/hbsi0425/gallery11.jpg",
+      "/images/hbsi0425/gallery12.jpg",
+      "/images/hbsi0425/gallery13.jpg",
+      "/images/hbsi0425/gallery14.jpg",
+      "/images/hbsi0425/gallery15.jpg",
+      "/images/hbsi0425/gallery16.jpg",
+      "/images/hbsi0425/gallery17.jpg",
+      "/images/hbsi0425/gallery18.jpg"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/uiVANv2jHDw",
+  "position": "afterCalendar"
+},
+    "map": {
+  "name": "시그니엘 부산",
+  "address": "4층 그랜드볼룸홀\n부산 해운대구 달맞이길 30",
+  "lat": 35.160294214382716,
+  "lng": 129.16921767452897,
+  "transport": {
+  "custom": [
+    {
+      "title": "버스",
+      "description": "부산역 : 급행 1003번 - 해운대 온천사거리 하차\n부산역 : 급행 1001번 - 이마트 ・ 중동역 하차\n김해공항 : 일반 307번 - 해운대 온천사거리 하차\n* 버스 하차 후 도보 약 10분\n* LCT GATE 3을 통해 3층 시그니엘 부산 입구로 이동"
+    },
+    {
+      "title": "지하철",
+      "description": "2호선 중동역 7번 출구"
+    },
+    {
+      "title": "자동차",
+      "description": "내비게이션 '시그니엘 부산' 검색\n호텔 전용 주차장 : 지하 1층\n만차 시 : LCT 몰 방면 진입 - 지하 2~5층 주차\n* LCT 몰 GATE 3 엘리베이터 - 3층 하차\n- 세븐일레븐 방면 50m 시그니엘 부산 입구"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "식사 안내",
+    "content": "코스요리가 좌석에 제공되는\n동시예식으로 진행됩니다.\n모바일 청첩장을 통해\n참석여부를 꼭 응답해주시고,\n예식 당일 지정된 좌석 확인 후\n착석 부탁드립니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "조현배", "bank": "국민", "number": "949002-00-154596" },
+        { "name": "조웅래", "bank": "농협", "number": "851-12-137871" },
+        { "name": "윤미희", "bank": "농협", "number": "808-12-253021" }
+      ],
+      "bride": [
+        { "name": "이소이", "bank": "부산", "number": "112-2037-4160-04" },
+        { "name": "이용범", "bank": "부산", "number": "112-2127-2510-09" },
+        { "name": "정희숙", "bank": "농협", "number": "232-12-002825-0" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1uROYCfxLba_TNHYxvPzWzJb4i9AclovoHeciaOTfvNg"
+}
+  },
+  "tghr0214": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "03",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "정태건 & 황해리 결혼식에 초대합니다",
+      "groomName": "정태건",
+      "brideName": "황해리",
+      "date": "2027년 2월 14일 일요일 오후 4시",
+      "location": "로얄파크컨벤션",
+      "message": "사소한 순간에도\n함께라서 웃는 두 사람이\n그 웃음을 오래 나누며 살아가려 합니다.\n\n사랑을 고백하는 날,\n곁에서 다정한 증인이 되어 주세요.",
+      "mainImage": "/images/tghr0214/main.jpg",
+      "thumbnail": "/images/tghr0214/thumbnail.jpg",
+      "kakaoThumbnail": "/images/tghr0214/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "정윤우",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김서연",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "황병욱",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "박수진",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "정태건", "relation": "신랑", "phone": "010-2702-1400" },
+        { "name": "정윤우", "relation": "아버님", "phone": "010-4337-9986" },
+        { "name": "김서연", "relation": "어머님", "phone": "010-3370-7828" }
+      ],
+      "bride": [
+        { "name": "황해리", "relation": "신부", "phone": "010-6617-0158" },
+        { "name": "황병욱", "relation": "아버님", "phone": "010-8899-6253" },
+        { "name": "박수진", "relation": "어머님", "phone": "010-3006-6253" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-02-14T16:00:00+09:00"
+    },
+    "gallery": [
+      "/images/tghr0214/gallery1.jpg?v=2",
+      "/images/tghr0214/gallery2.jpg?v=2",
+      "/images/tghr0214/gallery3.jpg?v=2",
+      "/images/tghr0214/gallery4.jpg?v=2",
+      "/images/tghr0214/gallery5.jpg?v=2",
+      "/images/tghr0214/gallery6.jpg?v=2",
+      "/images/tghr0214/gallery7.jpg?v=2",
+      "/images/tghr0214/gallery8.jpg?v=2",
+      "/images/tghr0214/gallery9.jpg?v=2",
+      "/images/tghr0214/gallery10.jpg?v=2",
+      "/images/tghr0214/gallery11.jpg?v=2",
+      "/images/tghr0214/gallery12.jpg?v=2",
+      "/images/tghr0214/gallery13.jpg?v=2",
+      "/images/tghr0214/gallery14.jpg?v=2",
+      "/images/tghr0214/gallery15.jpg?v=2",
+      "/images/tghr0214/gallery16.jpg?v=2",
+      "/images/tghr0214/gallery17.jpg?v=2"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "로얄파크컨벤션",
+  "address": "1층 파크홀\n서울특별시 용산구 이태원로 29",
+  "lat": 37.536818544923264,
+  "lng": 126.97547917251298,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "6호선 삼각지역 12번 출구 (도보 3분)\n4호선 삼각지역 1번 출구 (도보 5분)\n1호선 남영역 1번 출구 (도보 7분)"
+    },
+    {
+      "title": "버스",
+      "description": "전쟁기념관 하차: 용산03, 421, 740, 110A 등\n삼각지역 하차: 100, 150, 500, 605, 742 등"
+    },
+    {
+      "title": "주차 안내",
+      "description": "'로얄파크컨벤션' 검색 후\n전쟁기념관 지상·지하 주차장 이용\n*출차 전 웨딩홀 1층 로비 태블릿으로 주차 등록\n  (2시간 무료)"
+    }
+  ]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "정윤우(진무)", "bank": "국민", "number": "828-21-0053-415" },
+        { "name": "김서연", "bank": "국민", "number": "290302-04-111590" },
+        { "name": "정태건", "bank": "국민", "number": "290302-04-216961" }
+      ],
+      "bride": [
+        { "name": "황병욱", "bank": "국민", "number": "423702-01-317739" },
+        { "name": "박수진", "bank": "하나", "number": "394-81006-605907" },
+        { "name": "황해리", "bank": "국민", "number": "423702-01-311021" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "nhhj0109": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "02",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "권남훈 & 전희진 결혼식에 초대합니다",
+      "groomName": "권남훈",
+      "brideName": "전희진",
+      "date": "2027년 1월 9일 토요일 오후 6시 30분",
+      "location": "더베르G",
+      "message": "내가 잠들기 전,\n마지막으로 이야기하고 싶은 사람은\n바로 당신이에요.\n-영화 '해리가 샐리를 만났을 때'-",
+      "mainImage": "/images/nhhj0109/main.jpg",
+      "thumbnail": "/images/nhhj0109/thumbnail.jpg",
+      "kakaoThumbnail": "/images/nhhj0109/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "권상현",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김형희",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "전재범",
+      "symbol": "flower"
+    },
+    "mother": {
+      "name": "노해연",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "권남훈", "relation": "신랑", "phone": "01094220909" },
+        { "name": "권상현", "relation": "아버님", "phone": "01033477380" },
+        { "name": "김형희", "relation": "어머님", "phone": "01026007380" }
+      ],
+      "bride": [
+        { "name": "전희진", "relation": "신부", "phone": "01020487085" },
+        { "name": "노해연", "relation": "어머님", "phone": "01090047084" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-01-09T18:30:00+09:00"
+    },
+    "gallery": [
+      "/images/nhhj0109/gallery1.jpg",
+      "/images/nhhj0109/gallery2.jpg",
+      "/images/nhhj0109/gallery3.jpg",
+      "/images/nhhj0109/gallery4.jpg",
+      "/images/nhhj0109/gallery5.jpg",
+      "/images/nhhj0109/gallery6.jpg",
+      "/images/nhhj0109/gallery7.jpg",
+      "/images/nhhj0109/gallery8.jpg",
+      "/images/nhhj0109/gallery9.jpg",
+      "/images/nhhj0109/gallery10.jpg",
+      "/images/nhhj0109/gallery11.jpg",
+      "/images/nhhj0109/gallery12.jpg",
+      "/images/nhhj0109/gallery13.jpg",
+      "/images/nhhj0109/gallery14.jpg",
+      "/images/nhhj0109/gallery15.jpg",
+      "/images/nhhj0109/gallery16.jpg",
+      "/images/nhhj0109/gallery17.jpg",
+      "/images/nhhj0109/gallery18.jpg",
+      "/images/nhhj0109/gallery19.jpg",
+      "/images/nhhj0109/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "더베르G",
+  "address": "2F 가든홀\n서울 영등포구 국회대로 612, 코레일유통사옥 2F",
+  "lat": 37.5257954687063,
+  "lng": 126.902054445545,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "2,5호선 영등포구청역 4번 출구에서 약 600m\n(도보 약 7분)"
+    },
+    {
+      "title": "셔틀버스",
+      "description": "2,5호선 영등포구청역 5번 출구 뒤 (2대 상시 운영)"
+    },
+    {
+      "title": "주차",
+      "description": "B1~4 400대 동시 주차 (2시간 무료)"
+    }
+]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "권남훈", "bank": "신한은행", "number": "110412265977" },
+        { "name": "권상현", "bank": "신한은행", "number": "110540832890" },
+        { "name": "김형희", "bank": "농협", "number": "20302289073" }
+      ],
+      "bride": [
+        { "name": "전희진", "bank": "신한은행", "number": "110253997257" },
+        { "name": "노해연", "bank": "국민은행", "number": "38720101137401" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "ywye0306": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "07",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "최영우 & 김예은 결혼식에 초대합니다",
+      "groomName": "최영우",
+      "brideName": "김예은",
+      "date": "2027년 3월 6일 토요일 오후 2시 30분",
+      "location": "JW컨벤션",
+      "message": "같이 있으면 마음이 놓이는 사람과\n같은 집, 같은 하루를 보내려 합니다.\n늘 감사하는 마음으로 살겠습니다.\n따듯한 마음으로\n저희의 약속을 지켜봐 주세요.",
+      "mainImage": "/images/ywye0306/main.jpg",
+      "thumbnail": "/images/ywye0306/thumbnail.jpg",
+      "kakaoThumbnail": "/images/ywye0306/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "최정호",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김정미",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "김점환",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김귀희",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "최영우", "relation": "신랑", "phone": "010-7277-2614" },
+        { "name": "최정호", "relation": "아버님", "phone": "010-3138-2614" },
+        { "name": "김정미", "relation": "어머님", "phone": "010-3886-2614" }
+      ],
+      "bride": [
+        { "name": "김예은", "relation": "신부", "phone": "010-9390-7447" },
+        { "name": "김점환", "relation": "아버님", "phone": "010-7138-2131" },
+        { "name": "김귀희", "relation": "어머님", "phone": "010-8533-3553" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-03-06T14:30:00+09:00"
+    },
+    "gallery": [
+      "/images/ywye0306/gallery1.jpg",
+      "/images/ywye0306/gallery2.jpg",
+      "/images/ywye0306/gallery3.jpg",
+      "/images/ywye0306/gallery4.jpg",
+      "/images/ywye0306/gallery5.jpg",
+      "/images/ywye0306/gallery6.jpg",
+      "/images/ywye0306/gallery7.jpg",
+      "/images/ywye0306/gallery8.jpg",
+      "/images/ywye0306/gallery9.jpg",
+      "/images/ywye0306/gallery10.jpg",
+      "/images/ywye0306/gallery11.jpg",
+      "/images/ywye0306/gallery12.jpg",
+      "/images/ywye0306/gallery13.jpg",
+      "/images/ywye0306/gallery14.jpg",
+      "/images/ywye0306/gallery15.jpg",
+      "/images/ywye0306/gallery16.jpg",
+      "/images/ywye0306/gallery17.jpg",
+      "/images/ywye0306/gallery18.jpg",
+      "/images/ywye0306/gallery19.jpg",
+      "/images/ywye0306/gallery20.jpg",
+      "/images/ywye0306/gallery21.jpg",
+      "/images/ywye0306/gallery22.jpg",
+      "/images/ywye0306/gallery23.jpg",
+      "/images/ywye0306/gallery24.jpg",
+      "/images/ywye0306/gallery25.jpg",
+      "/images/ywye0306/gallery26.jpg",
+      "/images/ywye0306/gallery27.jpg",
+      "/images/ywye0306/gallery28.jpg",
+      "/images/ywye0306/gallery29.jpg",
+      "/images/ywye0306/gallery30.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "JW컨벤션",
+  "address": "신관 2층 루미에르홀\n울산 북구 진장유통1로 2",
+  "lat": 35.57323677806295,
+  "lng": 129.35597395841452,
+  "transport": {
+  "custom": [
+    {
+      "title": "[기차]",
+      "description": "KTX 울산역\n1) 5001번 리무진 → 태화강역 하차 후 택시(10분)\n2) 5003번 리무진 → 병영사거리 하차 후 택시(5분)\n3) 5005번 리무진 → 북구청앞 하차 후 택시(5분)\n\nKTX 이음 태화강역\n1) 택시 이용(약 10분)\n2) 742번, 중구03번 버스 탑승(30분)"
+    },
+    {
+      "title": "[버스]",
+      "description": "울산 시내버스\n122/225/226/422/462/472/742/772/중구01/ 중구03/중구04/북구07\n→ 울산 우편집중국앞 하차"
+    },
+    {
+      "title": "[자가용]",
+      "description": "웨딩홀 건물뒷편 주차장 이용\n2시간 30분 무료주차 가능"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "식사 안내",
+    "content": "신관 1층 연회장에서 뷔페로 준비되어 있습니다.\n식권은 축의대에서 수령해 주세요."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "최영우", "bank": "새마을금고", "number": "6226100105077" },
+        { "name": "최정호", "bank": "새마을금고", "number": "6251100126021" },
+        { "name": "김정미", "bank": "농협", "number": "81581356157979" }
+      ],
+      "bride": [
+        { "name": "김예은", "bank": "카카오뱅크", "number": "3333083476494" },
+        { "name": "김점환", "bank": "부산은행", "number": "1122317033300" },
+        { "name": "김귀희", "bank": "농협", "number": "3560759692153" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1DSEqxRorfYKuWUsCJdjVMFdxEcGRGRLh1v86Gd4lf2U"
+}
+  },
+  "jhnr1219": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "01",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "추재현 & 권나림 결혼식에 초대합니다",
+      "groomName": "추재현",
+      "brideName": "권나림",
+      "date": "2026년 12월 19일 토요일 오후 12시 30분",
+      "location": "더세인트",
+      "message": "새하얀 겨울날\n저희 두 사람이 부부로서\n첫걸음을 내딛습니다.\n6년의 사랑이 계절을 넘어\n영원이 되는 이 날\n함께해 주신다면 더없이 행복하겠습니다.",
+      "mainImage": "/images/jhnr1219/main.jpg",
+      "thumbnail": "/images/jhnr1219/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jhnr1219/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "추시남",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "이영미",
+      "symbol": "none"
+    },
+    "relation": "차남"
+  },
+  "bride": {
+    "father": {
+      "name": "권오찬",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "송지양",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": false,
+      "groom": [],
+      "bride": []
+    },
+    "calendar": {
+      "date": "2026-12-19T12:30:00+09:00"
+    },
+    "gallery": [
+      "/images/jhnr1219/gallery1.jpg",
+      "/images/jhnr1219/gallery2.jpg",
+      "/images/jhnr1219/gallery3.jpg",
+      "/images/jhnr1219/gallery4.jpg",
+      "/images/jhnr1219/gallery5.jpg",
+      "/images/jhnr1219/gallery6.jpg",
+      "/images/jhnr1219/gallery7.jpg",
+      "/images/jhnr1219/gallery8.jpg",
+      "/images/jhnr1219/gallery9.jpg",
+      "/images/jhnr1219/gallery10.jpg",
+      "/images/jhnr1219/gallery11.jpg",
+      "/images/jhnr1219/gallery12.jpg",
+      "/images/jhnr1219/gallery13.jpg",
+      "/images/jhnr1219/gallery14.jpg",
+      "/images/jhnr1219/gallery15.jpg",
+      "/images/jhnr1219/gallery16.jpg",
+      "/images/jhnr1219/gallery17.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "더세인트",
+  "address": "41층 파노라마홀\n서울 구로구 경인로 662 디큐브시티",
+  "lat": 37.50909248012964,
+  "lng": 126.88957722970638,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "1호선·2호선 신도림역 1번 출구"
+    },
+    {
+      "title": "버스",
+      "description": "정류장명: 신도림역\n간선버스 160, 503, 600, 660, 662\n지선버스 5615, 5714, 6512, 6513, 6515, 6516, 6637\n직행버스 301, 320\n일반 10, 11-1, 11-2, 530, 83, 88"
+    },
+    {
+      "title": "자가용",
+      "description": "서울 구로구 경인로 662 디큐브시티"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "<화환>",
+    "content": "예식장 규정상 화환 반입이 어려운 점\n너그러운 양해 부탁드립니다.\n축하해 주시는 따뜻한 마음만\n감사히 받겠습니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "추시남", "bank": "국민은행", "number": "42400201188787" },
+        { "name": "이영미", "bank": "국민은행", "number": "781240017917" },
+        { "name": "추재현", "bank": "기업은행", "number": "01072050222" }
+      ],
+      "bride": [
+        { "name": "권오찬", "bank": "기업은행", "number": "28009743001017" },
+        { "name": "송지양", "bank": "농협", "number": "71704356070133" },
+        { "name": "권나림", "bank": "기업은행", "number": "01096461519" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1jgoEwp8tiRfs5P2YERnkL-vgfiHaQhxBnp6f_lX1y2k"
+}
+  },
+  "gjjh0109": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "03",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "서규진 & 이주현 결혼식에 초대합니다",
+      "groomName": "서규진",
+      "brideName": "이주현",
+      "date": "2027년 1월 9일 토요일 오후 1시",
+      "location": "거제 소노캄",
+      "message": "계절의 끝에서 시작되는 아주 특별한 이야기\n두 사람이 하나가 되어\n세상에서 가장 따뜻한 겨울을 만듭니다.\n한 해 동안 고마웠던 마음을 전하며\n함께해 주신 여러분을\n소중한 자리에 초대합니다.",
+      "mainImage": "/images/gjjh0109/main.jpg?v=1",
+      "thumbnail": "/images/gjjh0109/thumbnail.jpg",
+      "kakaoThumbnail": "/images/gjjh0109/thumbnail_kakao.jpg?v=1"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "서춘근",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "황정분",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "이성수",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "박상희",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": false,
+      "groom": [],
+      "bride": []
+    },
+    "calendar": {
+      "date": "2027-01-09T13:00:00+09:00"
+    },
+    "gallery": [
+      "/images/gjjh0109/gallery1.jpg",
+      "/images/gjjh0109/gallery2.jpg",
+      "/images/gjjh0109/gallery3.jpg",
+      "/images/gjjh0109/gallery4.jpg",
+      "/images/gjjh0109/gallery5.jpg",
+      "/images/gjjh0109/gallery6.jpg",
+      "/images/gjjh0109/gallery7.jpg",
+      "/images/gjjh0109/gallery8.jpg",
+      "/images/gjjh0109/gallery9.jpg",
+      "/images/gjjh0109/gallery10.jpg",
+      "/images/gjjh0109/gallery11.jpg",
+      "/images/gjjh0109/gallery12.jpg",
+      "/images/gjjh0109/gallery13.jpg",
+      "/images/gjjh0109/gallery14.jpg",
+      "/images/gjjh0109/gallery15.jpg",
+      "/images/gjjh0109/gallery16.jpg",
+      "/images/gjjh0109/gallery17.jpg",
+      "/images/gjjh0109/gallery18.jpg",
+      "/images/gjjh0109/gallery19.jpg",
+      "/images/gjjh0109/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/yHn65ZVIRnY",
+  "position": "afterCalendar",
+  "thumbnail": "https://img.youtube.com/vi/yHn65ZVIRnY/hqdefault.jpg"
+},
+    "map": {
+  "name": "거제 소노캄",
+  "address": "WEST동 지하3층 그랜드볼룸홀\n경남 거제시 일운면 거제대로 2660",
+  "lat": 34.84351151200175,
+  "lng": 128.7029871295136,
+  "transport": {
+  "custom": []
+}
+},
+"information": [
+  {
+    "title": "포토월 안내",
+    "content": "예식장 입구에 포토월이 마련되어 있습니다.\n소중한 순간을 사진으로 남기며\n저희의 결혼식을 함께 기념해 주세요."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "서춘근", "bank": "농협", "number": "352-0335-8248-63" },
+        { "name": "황정분", "bank": "농협", "number": "825071-51-016271" },
+        { "name": "서규진", "bank": "농협", "number": "352-0398-0026-83" }
+      ],
+      "bride": [
+        { "name": "박상희", "bank": "수협", "number": "2010-1022-9966" },
+        { "name": "이주현", "bank": "농협", "number": "302-1594-4695-11" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1ToWifUp03MPjA7ROSPqk8ukMU4Rtp7wS2uoaWQTyJtk"
+}
+  },
+  "twhl1204": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "01",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "김태완 & 김혜림 피로연에 초대합니다.",
+      "groomName": "김태완",
+      "brideName": "김혜림",
+      "date": "2026년 12월 4일 금요일 오후 5시",
+      "location": "호텔 쏠레르",
+      "message": "크리스마스에 시작된 우리의 인연이\n어느새 평생을 함께할 약속이 되었습니다.\n\n오는 12월 12일, 가족들과 함께\n뜻깊은 예식을 올리며 부부가 됩니다.\n\n직접 모시지 못하는 아쉬운 마음과\n그동안 보내주신 따뜻한 마음에 감사드리고자\n작은 자리를 마련했습니다.\n\n저희의 새로운 시작에 함께하시어\n따뜻한 축복을 보내주신다면\n그 마음 오래도록 간직하겠습니다.\n\n우리의 새로운 계절에\n소중한 분들을 초대합니다.",
+      "mainImage": "/images/twhl1204/main.jpg",
+      "thumbnail": "/images/twhl1204/thumbnail.jpg",
+      "kakaoThumbnail": "/images/twhl1204/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "박순자",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "김주윤",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "유선복",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "김태완", "relation": "신랑", "phone": "010-2580-4540" },
+        { "name": "박순자", "relation": "어머님", "phone": "010-2562-5250" }
+      ],
+      "bride": [
+        { "name": "김혜림", "relation": "신부", "phone": "010-3085-1013" },
+        { "name": "김주윤", "relation": "아버님", "phone": "010-4119-0569" },
+        { "name": "유선복", "relation": "어머님", "phone": "010-5404-0569" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-12-04T17:00:00+09:00"
+    },
+    "gallery": [
+      "/images/twhl1204/gallery1.jpg",
+      "/images/twhl1204/gallery2.jpg",
+      "/images/twhl1204/gallery3.jpg",
+      "/images/twhl1204/gallery4.jpg",
+      "/images/twhl1204/gallery5.jpg",
+      "/images/twhl1204/gallery6.jpg",
+      "/images/twhl1204/gallery7.jpg",
+      "/images/twhl1204/gallery8.jpg",
+      "/images/twhl1204/gallery9.jpg",
+      "/images/twhl1204/gallery10.jpg",
+      "/images/twhl1204/gallery11.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "호텔 쏠레르",
+  "address": "2층 루미에르\n충남 보령시 해수욕장8길 28",
+  "lat": 36.3137543936943,
+  "lng": 126.51214576425,
+  "transport": {
+  "custom": []
+}
+},
+"information": [
+  {
+    "title": "예식 안내",
+    "content": "결혼식은 가족예식으로만 진행이 됩니다.\n장소 : 호텔 크레센도 서울\n일시 : 2026.12.12 12:00\n참고만 부탁드리겠습니다.\n감사합니다."
+  }
+],
+    "accounts": {
+      "groom": [],
+      "bride": []
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "twhl1212": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "01",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "김태완 & 김혜림 결혼합니다.",
+      "groomName": "김태완",
+      "brideName": "김혜림",
+      "date": "2026년 12월 12일 토요일 오후 12시",
+      "location": "호텔 크레센도",
+      "message": "크리스마스에 시작된 우리의 인연이\n어느새 평생을 함께할 약속이 되었습니다.\n\n오는 12월 12일, 저희 두 사람은\n양가 가족들과 함께하는 작은 예식으로\n부부로서의 첫걸음을 내딛게 되었습니다.\n\n소중한 분들을 모두 모시고\n기쁨을 나누고 싶은 마음도 컸지만,\n이번 예식은 양가 가족들과 함께\n조용하고 뜻깊은 시간으로\n준비하게 되었습니다.\n\n저희의 새로운 시작을\n따뜻하게 축복해 주시는\n모든 분들의 마음에 깊이 감사드리며,\n그 소중한 마음 오래도록 간직하겠습니다.\n\n서로의 가장 든든한 편이 되어\n같은 곳을 바라보며 함께 걸어가겠습니다.\n\n저희 두 사람, 이제 부부가 됩니다.",
+      "mainImage": "/images/twhl1204/main02.jpg?v=2",
+      "thumbnail": "/images/twhl1204/thumbnail02.jpg",
+      "kakaoThumbnail": "/images/twhl1204/thumbnail_kakao02.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "박순자",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "김주윤",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "유선복",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "김태완", "relation": "신랑", "phone": "010-2580-4540" },
+        { "name": "박순자", "relation": "어머님", "phone": "010-2562-5250" }
+      ],
+      "bride": [
+        { "name": "김혜림", "relation": "신부", "phone": "010-3085-1013" },
+        { "name": "김주윤", "relation": "아버님", "phone": "010-4119-0569" },
+        { "name": "유선복", "relation": "어머님", "phone": "010-5404-0569" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-12-12T12:00:00+09:00"
+    },
+    "gallery": [
+      "/images/twhl1204/gallery1.jpg",
+      "/images/twhl1204/gallery2.jpg",
+      "/images/twhl1204/gallery3.jpg",
+      "/images/twhl1204/gallery4.jpg",
+      "/images/twhl1204/gallery5-1.jpg",
+      "/images/twhl1204/gallery5.jpg",
+      "/images/twhl1204/gallery6.jpg",
+      "/images/twhl1204/gallery7.jpg",
+      "/images/twhl1204/gallery8.jpg",
+      "/images/twhl1204/gallery9.jpg",
+      "/images/twhl1204/gallery10.jpg",
+      "/images/twhl1204/gallery11.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "호텔 크레센도 서울",
+  "address": "11층\n서울 강남구 봉은사로 428",
+  "lat": 37.510854802345044,
+  "lng": 127.04689261367498,
+  "transport": {
+  "custom": []
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [],
+      "bride": []
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "cgjw0131": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "08",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "김찬규 & 강지원 결혼식에 초대합니다",
+      "groomName": "김찬규",
+      "brideName": "강지원",
+      "date": "2027년 1월 31일 일요일 오전 10시 50분",
+      "location": "더뉴웨딩컨벤션",
+      "message": "소복이 눈이 내려앉은 겨울날,\n저희 두 사람이 부부가 됩니다.\n\n서로의 곁에서 함께 웃고, 함께 걸으며\n늘 변함없는 가정을 이루어가겠습니다.\n\n저희 두 사람이 부부가 되는날\n소중한 걸음으로 축복해 주시면\n감사하겠습니다.",
+      "mainImage": "/images/cgjw0131/main.jpg",
+      "thumbnail": "/images/cgjw0131/thumbnail.jpg",
+      "kakaoThumbnail": "/images/cgjw0131/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "김성노",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김형순",
+      "symbol": "none"
+    },
+    "relation": "차남"
+  },
+  "bride": {
+    "father": {
+      "name": "강유일",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "박연재",
+      "symbol": "none"
+    },
+    "relation": "차녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "김찬규", "relation": "신랑", "phone": "010-2222-9817" },
+        { "name": "김형순", "relation": "어머님", "phone": "010-2218-9069" }
+      ],
+      "bride": [
+        { "name": "강지원", "relation": "신부", "phone": "010-4643-1852" },
+        { "name": "박연재", "relation": "어머님", "phone": "010-9117-1551" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-01-31T10:50:00+09:00"
+    },
+    "gallery": [
+      "/images/cgjw0131/gallery1.jpg",
+      "/images/cgjw0131/gallery2.jpg",
+      "/images/cgjw0131/gallery3.jpg",
+      "/images/cgjw0131/gallery4.jpg",
+      "/images/cgjw0131/gallery5.jpg",
+      "/images/cgjw0131/gallery6.jpg",
+      "/images/cgjw0131/gallery7.jpg",
+      "/images/cgjw0131/gallery8.jpg",
+      "/images/cgjw0131/gallery9.jpg",
+      "/images/cgjw0131/gallery10.jpg",
+      "/images/cgjw0131/gallery11.jpg",
+      "/images/cgjw0131/gallery12.jpg",
+      "/images/cgjw0131/gallery13.jpg",
+      "/images/cgjw0131/gallery14.jpg",
+      "/images/cgjw0131/gallery15.jpg",
+      "/images/cgjw0131/gallery16.jpg",
+      "/images/cgjw0131/gallery17.jpg",
+      "/images/cgjw0131/gallery18.jpg",
+      "/images/cgjw0131/gallery19.jpg",
+      "/images/cgjw0131/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "더뉴웨딩컨벤션",
+  "address": "5층 제니스홀\n서울 강서구 공항대로36길 57",
+  "lat": 37.5562853239087,
+  "lng": 126.836883731894,
+  "transport": {
+  "custom": [
+    {
+      "title": "찾아가는 길",
+      "description": "5호선(방화행)발산역 하차 7번출구 도보 2분이면 도착하는 강서구웨딩홀, 더뉴컨벤션입니다.\n단독웨딩홀이라 지하1층~지하4층 주차 1000석 가능\n만석일 경우 주차장내에 주차요원 티켓 받고 난 이후 이대서울주차장 주차가능\n하객입장시 2시간 주차무료"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "식사 안내",
+    "content": "식전 30분 ~ (10시20분 ~ 12시50분까지)\n식시간 이후 2시간 식사가능\n연회실(식사) 이용은 안내방송 혹은\n축의대에 물어봐주시면 됩니다. (2층 or 3층)"
+  },
+  {
+    "title": "포토테이블 안내",
+    "content": "포토테이블 사진촬영 가능합니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "김찬규", "bank": "국민은행", "number": "650702-01-388052" },
+        { "name": "김형순", "bank": "국민은행", "number": "049-21-0944-375" }
+      ],
+      "bride": [
+        { "name": "강지원", "bank": "국민은행", "number": "090502-04-375136" },
+        { "name": "박연재", "bank": "신한은행", "number": "110-082-749470" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1gpKSPfA5svj8TwSI5ePUVhhE2fpHJCwG2AaWCbPjfhM"
+}
+  },
+  "etmy0228": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "10",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "김의태 & 진미영 결혼식에 초대합니다",
+      "groomName": "김의태",
+      "brideName": "진미영",
+      "date": "2027년 2월 28일 일요일 오후 3시",
+      "location": "MJ컨벤션",
+      "message": "나는 어느 날이라는 말이 좋다.\n어느 날 나는 태어났고\n어느 날 당신도 만났으니까.\n그리고 오늘도 어느 날이니까.\n\n- 김용택, '어느 날'-\n\n저희 두 사람에게 오래도록 기억될 어느 날,\n평생을 함께할 약속을 하려 합니다.\n그 특별한 날에 소중한 분들을 초대합니다.",
+      "mainImage": "/images/etmy0228/main.jpg",
+      "thumbnail": "/images/etmy0228/thumbnail.jpg",
+      "kakaoThumbnail": "/images/etmy0228/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "김종철",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "최영순",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "진상현",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "서명옥",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "김의태", "relation": "신랑", "phone": "010-8732-9235" },
+        { "name": "김종철", "relation": "아버님", "phone": "010-3127-5869" },
+        { "name": "최영순", "relation": "어머님", "phone": "010-2767-7235" }
+      ],
+      "bride": [
+        { "name": "진미영", "relation": "신부", "phone": "010-4841-6084" },
+        { "name": "진상현", "relation": "아버님", "phone": "010-3841-7837" },
+        { "name": "서명옥", "relation": "어머님", "phone": "010-5065-6084" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-02-28T15:00:00+09:00"
+    },
+    "gallery": [],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/6KvrppOeM04",
+  "ratio": "vertical",
+  "position": "afterCalendar"
+},
+    "map": {
+  "name": "MJ컨벤션",
+  "address": "3층 다이너스티홀\n경기 부천시 소사구 경인로 386",
+  "lat": 37.481797926107355,
+  "lng": 126.79851199347375,
+  "transport": {
+  "custom": [
+    {
+      "title": "주차",
+      "description": "웨딩홀 주차타워 이용 가능 (2시간 무료)"
+    },
+    {
+      "title": "지하철",
+      "description": "1호선 · 서해선 소사역 1번 출구 건너편 좌측 70m"
+    },
+    {
+      "title": "버스",
+      "description": "소사어울마당삼거리 · MJ 컨벤션 : 19, 83, 88, 88-1\n소사어울마당 삼거리 : 53, 60-1\n소사역 · 소사지구대 : 19, 53, 83, 88\n소사 푸르지오 : 56, 56-1, 60"
+    }
+]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "김의태", "bank": "카카오뱅크", "number": "79423600942" },
+        { "name": "김종철", "bank": "농협", "number": "3560700097123" },
+        { "name": "최영순", "bank": "우체국", "number": "10411702145369" }
+      ],
+      "bride": [
+        { "name": "진미영", "bank": "카카오뱅크", "number": "79423030844" },
+        { "name": "진상현", "bank": "농협", "number": "81106852054483" },
+        { "name": "서명옥", "bank": "신한", "number": "110333973589" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1H6hyC-UTmT4xavG3Odcl01LmX18Dk594Apn9z9OLQT8"
+}
+  },
+  "jsyj1220": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "04",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "박준성 & 오유진 결혼식에 초대합니다",
+      "groomName": "박준성",
+      "brideName": "오유진",
+      "date": "2026년 12월 20일 일요일 오후 1시",
+      "location": "소노펠리체 컨벤션",
+      "message": "2019년의 어느 날 시작된 인연으로\n일곱 번의 사계절을\n차곡차곡 함께 건너왔습니다.\n\n늘 곁에 있을 때 비로소 가장 나다운,\n사랑스러운 사람을 만나\n서로의 가장 따뜻한 온기가 되어주었습니다.\n\n오랜 시간 다져온 단단한 마음을 모아\n이제 부부라는 이름으로\n평생을 나란히 걷고자 합니다.\n\n저희의 오랜 진심이 결실을 맺는 날,\n소중한 발걸음으로\n자리를 빛내어 축복해 주세요.",
+      "mainImage": "/images/jsyj1220/main.jpg",
+      "thumbnail": "/images/jsyj1220/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jsyj1220/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "박봉수",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김정희",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "오경주",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김명숙",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "박준성", "relation": "신랑", "phone": "010-7373-7349" },
+        { "name": "박봉수", "relation": "아버님", "phone": "010-5314-1549" },
+        { "name": "김정희", "relation": "어머님", "phone": "010-8958-7008" }
+      ],
+      "bride": [
+        { "name": "오유진", "relation": "신부", "phone": "010-4874-6996" },
+        { "name": "오경주", "relation": "아버님", "phone": "010-2204-9724" },
+        { "name": "김명숙", "relation": "어머님", "phone": "010-7238-6996" }
+      ]
+    },
+    "calendar": {
+      "date": "2026-12-20T13:00:00+09:00"
+    },
+    "gallery": [
+      "/images/jsyj1220/gallery1.jpg?v=1",
+      "/images/jsyj1220/gallery2.jpg?v=1",
+      "/images/jsyj1220/gallery4.jpg?v=1",
+      "/images/jsyj1220/gallery5.jpg?v=1",
+      "/images/jsyj1220/gallery6.jpg?v=1",
+      "/images/jsyj1220/gallery7.jpg?v=1",
+      "/images/jsyj1220/gallery3.jpg?v=1",
+      "/images/jsyj1220/gallery8.jpg?v=1",
+      "/images/jsyj1220/gallery9.jpg?v=1",
+      "/images/jsyj1220/gallery10.jpg?v=1",
+      "/images/jsyj1220/gallery11.jpg?v=1",
+      "/images/jsyj1220/gallery12.jpg?v=1",
+      "/images/jsyj1220/gallery13.jpg?v=1",
+      "/images/jsyj1220/gallery14.jpg?v=1",
+      "/images/jsyj1220/gallery15.jpg?v=1",
+      "/images/jsyj1220/gallery16.jpg?v=1",
+      "/images/jsyj1220/gallery17.jpg?v=1",
+      "/images/jsyj1220/gallery18.jpg?v=1",
+      "/images/jsyj1220/gallery19.jpg?v=1",
+      "/images/jsyj1220/gallery20.jpg?v=1",
+      "/images/jsyj1220/gallery21.jpg?v=1",
+      "/images/jsyj1220/gallery22.jpg?v=1",
+      "/images/jsyj1220/gallery23.jpg?v=1",
+      "/images/jsyj1220/gallery24.jpg?v=1",
+      "/images/jsyj1220/gallery25.jpg?v=1",
+      "/images/jsyj1220/gallery26.jpg?v=1",
+      "/images/jsyj1220/gallery27.jpg?v=1",
+      "/images/jsyj1220/gallery28.jpg?v=1",
+      "/images/jsyj1220/gallery29.jpg?v=1",
+      "/images/jsyj1220/gallery30.jpg?v=1"
+    ],
+    "video": {
+  "enabled": true,
+  "type": "youtube",
+  "url": "https://www.youtube.com/embed/rgMaHVp0UoA",
+  "position": "afterCalendar"
+},
+    "map": {
+  "name": "소노펠리체 컨벤션",
+  "address": "도심공항터미널 3층 다이아몬드홀\n서울특별시 강남구 테헤란로87길 22",
+  "lat": 37.50963369029075,
+  "lng": 127.05945885088677,
+  "transport": {
+  "custom": [
+    {
+      "title": "자가용",
+      "description": "도심공항 터미널 주차장 이용\n(2시간 무료 주차 가능, 600대)\n- 현대 백화점으로 입차하지 않도록 유의해주세요!"
+    },
+    {
+      "title": "지하철",
+      "description": "2호선 삼성역 5번 출구 (도보 7분)\n- 지하 코엑스몰보다 지상으로 찾아오시면 편리합니다.\n- 코엑스몰 통해 이동 시 별마당도서관 인근,\n  <까사미아 매장 앞 엘리베이터> 이용해주세요!\n9호선 봉은사역 7번 출구 (도보 10분)"
+    },
+    {
+      "title": "버스",
+      "description": "한국무역센터 삼성역 정류장\n(정류장 코드 23-201, 도보 6분)\n- 간선 : 146, 333, 341, 360, 740\n- 지선 : 3411/ 광역 : M6450\n- 마을 : 강남07, 강남08\n- 직행 : 1100, 1700, 2000, 2000-1, 7007, 500-2"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "재즈공연 및 웰컴드링크",
+    "content": "예식 30분 전부터 로비 내\n재즈공연 및 웰컴드링크가 준비되어 있습니다."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "박준성", "bank": "신한", "number": "110-310-219636" },
+        { "name": "박봉수", "bank": "농협", "number": "221117-51-012841" },
+        { "name": "김정희", "bank": "농협", "number": "351-0135-7217-83" }
+      ],
+      "bride": [
+        { "name": "오유진", "bank": "우리", "number": "1002-853-294767" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "hdyl0130": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "06",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "노희동 & 이예린 결혼식에 초대합니다",
+      "groomName": "노희동",
+      "brideName": "이예린",
+      "date": "2027년 1월 30일 토요일 오후 5시",
+      "location": "트라디노이",
+      "message": "서로를 아끼고 사랑하는 마음으로\n평생을 함께 하기로 약속하였습니다.\n\n소중한 분들을 모시고\n새로운 출발의 순간을 나누고자 합니다.\n\n귀한 걸음으로 자리를 빛내 주시고\n따뜻한 축복을 전해주시면 감사하겠습니다.",
+      "mainImage": "/images/hdyl0130/main.jpg",
+      "thumbnail": "/images/hdyl0130/thumbnail.jpg",
+      "kakaoThumbnail": "/images/hdyl0130/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김춘애",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "이승철",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "박미경",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": false,
+      "groom": [],
+      "bride": []
+    },
+    "calendar": {
+      "date": "2027-01-30T17:00:00+09:00"
+    },
+    "gallery": [
+      "/images/hdyl0130/gallery1.jpg",
+      "/images/hdyl0130/gallery2.jpg",
+      "/images/hdyl0130/gallery3.jpg",
+      "/images/hdyl0130/gallery4.jpg",
+      "/images/hdyl0130/gallery5.jpg",
+      "/images/hdyl0130/gallery6.jpg",
+      "/images/hdyl0130/gallery7.jpg",
+      "/images/hdyl0130/gallery8.jpg",
+      "/images/hdyl0130/gallery9.jpg",
+      "/images/hdyl0130/gallery10.jpg",
+      "/images/hdyl0130/gallery11.jpg",
+      "/images/hdyl0130/gallery12.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "트라디노이",
+  "address": "6층 단독홀\n서울 강남구 도곡로99길 16",
+  "lat": 37.5018491286094,
+  "lng": 127.066014297906,
+  "transport": {
+  "custom": [
+    {
+      "title": "<주차>",
+      "description": "본관 내 : 발렛주차 약 30대 가능\n외부 주차 : 대치 2동 주민센터 주차장 - 도보 2분 거리\n무료 발렛파킹 (2시간 무료주차)"
+    },
+    {
+      "title": "<지하철>",
+      "description": "삼성역 3번 출구 도보 15분"
+    }
+]
+}
+},
+"information": [],
+    "accounts": {
+      "groom": [
+        { "name": "노희동", "bank": "신한은행", "number": "110294609678" }
+      ],
+      "bride": [
+        { "name": "이예린", "bank": "기업은행", "number": "12215073101019" }
+      ]
+    },
+    "rsvp": {
+  "enabled": true,
+  "sheetId": "1iw1w6_75JsxxB8n4sr89j8dHEyplZwm5t03kHZZiRP8"
+}
+  },
+  "jkhs0123": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "02",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "김준구 & 이혜수 결혼식에 초대합니다",
+      "groomName": "김준구",
+      "brideName": "이혜수",
+      "date": "2027년 1월 23일 토요일 오후 1시 40분",
+      "location": "상록아트홀",
+      "message": "말없이 흘러온 시간 속에서도\n서로의 존재는 늘 분명했습니다.\n그 조용한 확신이\n저희를 여기까지 이끌어주었고\n이제 같은 방향을 바라보며\n함께 걸어가려 합니다.\n두 사람의 소중하고 예쁜 이야기가\n시작되는 기적 같은 순간에\n여러분을 초대합니다.",
+      "mainImage": "/images/jkhs0123/main.jpg",
+      "thumbnail": "/images/jkhs0123/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jkhs0123/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "김주현",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "임선아",
+      "symbol": "none"
+    },
+    "relation": "장남"
+  },
+  "bride": {
+    "father": {
+      "name": "이정균",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김정숙",
+      "symbol": "flower"
+    },
+    "relation": "장녀"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "김준구", "relation": "신랑", "phone": "010-7758-8528" },
+        { "name": "김주현", "relation": "아버님", "phone": "010-6373-0213" },
+        { "name": "임선아", "relation": "어머님", "phone": "010-2797-8528" }
+      ],
+      "bride": [
+        { "name": "이혜수", "relation": "신부", "phone": "010-9984-2418" },
+        { "name": "이정균", "relation": "아버님", "phone": "010-5411-0718" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-01-23T13:40:00+09:00"
+    },
+    "gallery": [
+      "/images/jkhs0123/gallery1.jpg",
+      "/images/jkhs0123/gallery2.jpg",
+      "/images/jkhs0123/gallery3.jpg",
+      "/images/jkhs0123/gallery4.jpg",
+      "/images/jkhs0123/gallery5.jpg",
+      "/images/jkhs0123/gallery6.jpg",
+      "/images/jkhs0123/gallery7.jpg",
+      "/images/jkhs0123/gallery8.jpg",
+      "/images/jkhs0123/gallery9.jpg",
+      "/images/jkhs0123/gallery10.jpg",
+      "/images/jkhs0123/gallery11.jpg",
+      "/images/jkhs0123/gallery12.jpg",
+      "/images/jkhs0123/gallery13.jpg",
+      "/images/jkhs0123/gallery14.jpg",
+      "/images/jkhs0123/gallery15.jpg",
+      "/images/jkhs0123/gallery16.jpg",
+      "/images/jkhs0123/gallery17.jpg",
+      "/images/jkhs0123/gallery18.jpg",
+      "/images/jkhs0123/gallery19.jpg",
+      "/images/jkhs0123/gallery20.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "상록아트홀",
+  "address": "5층 아트홀\n서울 강남구 언주로 508 상록회관",
+  "lat": 37.50393754099543,
+  "lng": 127.04279535899536,
+  "transport": {
+  "custom": [
+    {
+      "title": "지하철",
+      "description": "2호선, 수인분당선 선릉역 5번 출구 도보 7분"
+    },
+    {
+      "title": "셔틀버스",
+      "description": "선릉역 5번 출구에서 운행(5분~10분 간격)"
+    },
+    {
+      "title": "일반버스",
+      "description": "KT 강남지사 하차:\n141(도봉산), 242(중랑, 신내역), 361(여의도)\n한국기술센터, 상록회관 하차:\n146(상계동), 341(하남), 360(송파), 740(덕은동)"
+    },
+    {
+      "title": "자가용",
+      "description": "네비게이션 \"서울상록회관\" 또는\n\"서울시 강남구 언주로 508\" 입력\n* 웨딩홀 건물 내 주차장 이용 가능"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "식사 안내",
+    "content": "4층 연회장에서 뷔페로 준비되어 있습니다.\n식권은 5층 축의대에서 수령해 주세요."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "김준구", "bank": "우리은행", "number": "1002-261-884782" },
+        { "name": "김주현", "bank": "신한은행", "number": "110-069-515700" },
+        { "name": "임선아", "bank": "신한은행", "number": "110-141-458823" }
+      ],
+      "bride": [
+        { "name": "이혜수", "bank": "국민은행", "number": "520701-01-243475" },
+        { "name": "이정균", "bank": "국민은행", "number": "061-21-1114-604" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
+}
+  },
+  "jbyr0221": {
+    "open": true,
+    "keepForever": false,
+    "bgm": "10",
+    "bgmAutoPlay": true,
+    "settings": {
+    "disableZoom": true
+  },
+    "intro": {
+      "title": "박종빈 & 하유림 결혼식에 초대합니다",
+      "groomName": "박종빈",
+      "brideName": "하유림",
+      "date": "2027년 2월 21일 일요일 오후 12시 50분",
+      "location": "JW컨벤션",
+      "message": "서로에게 가장 든든한 편이자\n인생의 가장 좋은 친구가 되려 합니다.\n혼자보다 둘이기에 더 단단해지는 마음으로\n다정하고 밝은 내일을 그려가겠습니다.\n그 약속의 자리에\n함께해 주시면 감사하겠습니다.",
+      "mainImage": "/images/jbyr0221/main.jpg",
+      "thumbnail": "/images/jbyr0221/thumbnail.jpg",
+      "kakaoThumbnail": "/images/jbyr0221/thumbnail_kakao.jpg"
+    },
+  "parents": {
+  "groom": {
+    "father": {
+      "name": "박명규",
+      "symbol": "none"
+    },
+    "mother": {
+      "name": "김유림",
+      "symbol": "none"
+    },
+    "relation": "아들"
+  },
+  "bride": {
+    "father": {
+      "name": "하상태",
+      "symbol": "go"
+    },
+    "mother": {
+      "name": "최미자",
+      "symbol": "none"
+    },
+    "relation": "딸"
+  }
+},
+    "contacts": {
+      "enabled": true,
+      "groom": [
+        { "name": "박종빈", "relation": "신랑", "phone": "010-9524-7988" },
+        { "name": "박명규", "relation": "아버님", "phone": "010-2562-5932" },
+        { "name": "김유림", "relation": "어머님", "phone": "010-3050-7945" }
+      ],
+      "bride": [
+        { "name": "하유림", "relation": "신부", "phone": "010-5135-1879" },
+        { "name": "최미자", "relation": "어머님", "phone": "010-4385-0939" }
+      ]
+    },
+    "calendar": {
+      "date": "2027-02-21T12:50:00+09:00"
+    },
+    "gallery": [
+      "/images/jbyr0221/gallery1.jpg",
+      "/images/jbyr0221/gallery2.jpg",
+      "/images/jbyr0221/gallery3.jpg",
+      "/images/jbyr0221/gallery4.jpg",
+      "/images/jbyr0221/gallery5.jpg",
+      "/images/jbyr0221/gallery6.jpg",
+      "/images/jbyr0221/gallery7.jpg",
+      "/images/jbyr0221/gallery8.jpg",
+      "/images/jbyr0221/gallery9.jpg",
+      "/images/jbyr0221/gallery10.jpg",
+      "/images/jbyr0221/gallery11.jpg",
+      "/images/jbyr0221/gallery12.jpg"
+    ],
+    "video": {
+  "enabled": false,
+  "type": "",
+  "url": "",
+  "position": ""
+},
+    "map": {
+  "name": "JW컨벤션",
+  "address": "3층 그랜드볼룸\n울산광역시 북구 진장유통로 35",
+  "lat": 35.573901946749984,
+  "lng": 129.35624049186904,
+  "transport": {
+  "custom": [
+    {
+      "title": "주차",
+      "description": "웨딩홀 건물뒷편 주차장 및 진장디플렉스 주차장 이용\n(2시간30분 무료주차 이용가능)"
+    },
+    {
+      "title": "대중교통",
+      "description": "· KTX 울산역\n1) KTX울산역 5001번 리무진버스\n→ 태화강역 하차 후 택시이용(약10분)\n2) KTX울산역 5003번 리무진버스\n→ 병영사거리 하차 후 택시이용(약5분)\n3) KTX울산역 5005번 리무진버스\n→ 북구청앞 하차 후 택시이용(약5분)\n· KTX 이음 태화강역\n1) 택시 이용시(약10분)\n2) 742번 버스, 중구03번 버스 탑승(약 30분 소요)\n· 울산공항 이용 택시이용(약5분)\n· 울산 시내버스 122/225/226/422/462/472/742/772\n→ 울산 우편집중국 하차\n· 부산버스 1224번(노포동터미널)\n→ 롯데마트 진장점 하차(도보2분)\n· 지선버스 중구01/중구03/중구04/북구07\n→ 울산 우편집중국 하차"
+    }
+]
+}
+},
+"information": [
+  {
+    "title": "식사 안내",
+    "content": "2층 연회장에서 뷔페로 준비되어 있습니다.\n식권은 3층 축의대에서 수령해 주세요."
+  }
+],
+    "accounts": {
+      "groom": [
+        { "name": "박종빈", "bank": "카카오뱅크", "number": "3333127197596" },
+        { "name": "박명규", "bank": "경남은행", "number": "517210212725" },
+        { "name": "김유림", "bank": "농협", "number": "81507352327032" }
+      ],
+      "bride": [
+        { "name": "하유림", "bank": "국민은행", "number": "61340204164463" },
+        { "name": "최미자", "bank": "농협", "number": "3120004304221" }
+      ]
+    },
+    "rsvp": {
+  "enabled": false
 }
   }
 }
